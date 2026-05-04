@@ -1,0 +1,1051 @@
+id,national_id,name,date_of_birth,department,position,hire_date,status
+1,60227680,Peter Kiprop,1962-06-19,Ministry of Education,Officer,2020-06-25 22:02:29.973043,active
+2,65774428,David Muthoni,1974-11-16,Ministry of Education,Officer,2017-08-02 22:02:29.973090,active
+3,30086875,Peter Wanjiku,1983-05-05,Ministry of Interior,Secretary,2016-06-26 22:02:29.973123,active
+4,31067988,Peter Kilonzo,1979-05-26,Ministry of Finance,Officer,2021-12-30 22:02:29.973153,active
+5,36760652,Grace Muthoni,1972-01-25,Ministry of Interior,Driver,2019-11-26 22:02:29.973188,active
+6,23708840,Elizabeth Achieng,1969-10-10,Ministry of Transport,Director,2018-12-09 22:02:29.973217,active
+7,42252583,Sarah Oduya,1981-08-23,Ministry of Health,Clerk,2016-06-28 22:02:29.973256,active
+8,16740395,James Kiprop,1988-06-20,Ministry of Health,Driver,2020-02-16 22:02:29.973287,active
+9,77321077,James Oduya,1981-07-27,Ministry of Health,Driver,2022-10-20 22:02:29.973321,active
+10,85131999,Elizabeth Achieng,1980-10-21,Ministry of Health,Assistant Director,2016-04-17 22:02:29.973371,active
+11,98225078,James Oduya,1966-05-29,Ministry of Transport,Secretary,2024-04-18 22:02:29.973408,active
+12,28425723,Anna Kamau,1997-03-27,Ministry of Transport,Clerk,2023-05-15 22:02:29.973443,active
+13,23522062,John Achieng,1964-02-09,Ministry of Education,Assistant Director,2018-08-24 22:02:29.973472,active
+14,45785244,Mary Wanjiku,1987-08-14,Ministry of Finance,Director,2021-07-16 22:02:29.973509,active
+15,47690438,Sarah Njeri,1968-11-16,Ministry of Transport,Officer,2021-06-01 22:02:29.973543,active
+16,14808806,James Kiprop,2000-01-04,Ministry of Education,Officer,2021-08-04 22:02:29.973578,active
+17,42403927,Grace Kilonzo,1978-03-08,Ministry of Interior,Secretary,2018-09-22 22:02:29.973650,active
+18,71295570,Elizabeth Kamau,1981-05-17,Ministry of Agriculture,Officer,2025-07-06 22:02:29.973690,active
+19,90156218,Sarah Ochieng,1985-01-14,Ministry of Agriculture,Clerk,2021-06-12 22:02:29.973720,active
+20,65326321,Michael Kamau,1973-11-30,Ministry of Health,Clerk,2021-01-03 22:02:29.973749,active
+21,65055130,Sarah Achieng,1972-08-31,Ministry of Transport,Secretary,2018-04-05 22:02:29.973784,active
+22,39856591,David Kilonzo,1965-11-21,Ministry of Health,Driver,2019-12-11 22:02:29.973820,active
+23,12236852,John Wanjiku,1986-08-18,Ministry of Finance,Clerk,2026-02-09 22:02:29.973853,active
+24,31914751,David Wairimu,1962-09-18,Ministry of Finance,Secretary,2019-12-14 22:02:29.973886,active
+25,11387882,Sarah Wanjiku,1975-05-31,Ministry of Agriculture,Director,2019-03-10 22:02:29.973925,deceased
+26,79217141,Anna Muthoni,1993-05-05,Ministry of Interior,Officer,2023-02-27 22:02:29.973953,active
+27,17304193,Sarah Njeri,1962-03-22,Ministry of Education,Director,2022-06-20 22:02:29.973994,active
+28,20735683,John Wanjiku,1996-05-01,Ministry of Finance,Officer,2019-08-21 22:02:29.974022,active
+29,92147365,Peter Ochieng,1968-11-15,Ministry of Health,Driver,2021-04-04 22:02:29.974056,active
+30,09577630,Anna Ochieng,1973-10-28,Ministry of Health,Driver,2022-10-12 22:02:29.974326,active
+31,56365163,David Ochieng,1984-01-09,Ministry of Transport,Secretary,2016-10-19 22:02:29.974467,active
+32,02456442,Grace Oduya,1987-08-12,Ministry of Finance,Secretary,2018-09-14 22:02:29.974507,active
+33,63876210,Sarah Kamau,1985-09-16,Ministry of Health,Director,2021-07-02 22:02:29.974544,active
+34,85733168,Mary Muthoni,1970-01-08,Ministry of Interior,Secretary,2020-12-09 22:02:29.974653,active
+35,02848695,Grace Ochieng,1993-11-08,Ministry of Agriculture,Director,2016-10-31 22:02:29.974696,active
+36,94184782,James Kamau,1986-04-30,Ministry of Finance,Director,2025-04-12 22:02:29.974723,active
+37,72380131,Sarah Wanjiku,1977-11-09,Ministry of Finance,Secretary,2020-12-03 22:02:29.974749,active
+38,42495687,Peter Kamau,1961-07-06,Ministry of Finance,Assistant Director,2017-09-12 22:02:29.974775,active
+39,38857784,Michael Muthoni,1980-09-08,Ministry of Transport,Assistant Director,2018-08-25 22:02:29.974801,active
+40,64141603,Elizabeth Kiprop,1964-08-18,Ministry of Transport,Officer,2016-06-05 22:02:29.974827,active
+41,40323737,Peter Kilonzo,1994-08-25,Ministry of Transport,Clerk,2017-09-30 22:02:29.974854,active
+42,59367679,Sarah Kiprop,1986-02-10,Ministry of Education,Officer,2020-11-02 22:02:29.974881,active
+43,65267167,Mary Oduya,1999-11-02,Ministry of Health,Secretary,2025-11-10 22:02:29.974908,active
+44,95939158,Sarah Wanjiku,1989-02-21,Ministry of Finance,Driver,2019-06-01 22:02:29.974934,active
+45,87505606,John Muthoni,1994-02-22,Ministry of Health,Director,2022-02-01 22:02:29.974960,active
+46,68747928,James Kamau,1979-11-10,Ministry of Interior,Secretary,2023-02-20 22:02:29.974999,active
+47,32924756,Anna Kiprop,1981-01-12,Ministry of Finance,Officer,2020-09-05 22:02:29.975068,active
+48,27387209,Mary Njeri,1990-01-22,Ministry of Transport,Secretary,2017-08-24 22:02:29.975110,active
+49,24740242,Elizabeth Achieng,1980-03-11,Ministry of Agriculture,Assistant Director,2021-05-18 22:02:29.975146,active
+50,95343273,James Oduya,1968-12-06,Ministry of Interior,Director,2023-01-18 22:02:29.975195,active
+51,79521121,John Wairimu,1966-05-03,Ministry of Health,Clerk,2019-12-11 22:02:29.975232,active
+52,29671024,Anna Oduya,1999-11-14,Ministry of Finance,Director,2024-11-13 22:02:29.975267,active
+53,84060153,Sarah Wanjiku,1983-08-01,Ministry of Transport,Secretary,2019-06-19 22:02:29.975300,deceased
+54,72544893,Elizabeth Kiprop,1985-08-23,Ministry of Interior,Clerk,2017-08-05 22:02:29.975335,active
+55,22611004,Elizabeth Kamau,1972-12-01,Ministry of Education,Assistant Director,2018-03-22 22:02:29.975372,active
+56,28022758,Sarah Muthoni,1965-11-11,Ministry of Education,Driver,2024-06-23 22:02:29.975408,active
+57,98013752,Mary Kamau,1988-10-20,Ministry of Interior,Director,2023-02-04 22:02:29.975443,active
+58,54004320,Elizabeth Ochieng,1999-04-13,Ministry of Interior,Assistant Director,2019-09-08 22:02:29.975482,active
+59,07469156,Grace Wanjiku,1980-01-24,Ministry of Transport,Assistant Director,2022-07-19 22:02:29.975515,active
+60,68362985,Grace Wanjiku,1973-11-05,Ministry of Finance,Clerk,2017-06-26 22:02:29.975547,active
+61,45965413,Grace Kamau,1991-08-27,Ministry of Education,Assistant Director,2019-12-28 22:02:29.975584,active
+62,12840677,Michael Wairimu,1961-10-27,Ministry of Transport,Clerk,2023-08-18 22:02:29.975621,active
+63,99418475,Michael Muthoni,1994-08-22,Ministry of Transport,Officer,2021-01-10 22:02:29.975652,active
+64,53958827,Peter Achieng,1998-08-14,Ministry of Agriculture,Assistant Director,2016-12-12 22:02:29.975682,active
+65,07856844,Anna Wairimu,1991-10-08,Ministry of Transport,Director,2022-07-16 22:02:29.975718,active
+66,89238434,Peter Muthoni,2000-10-13,Ministry of Interior,Officer,2020-08-05 22:02:29.975773,active
+67,91931809,John Oduya,1977-08-30,Ministry of Interior,Officer,2025-04-23 22:02:29.975809,active
+68,49366888,Peter Achieng,1986-05-01,Ministry of Transport,Secretary,2025-09-29 22:02:29.975887,active
+69,62622097,Mary Kamau,1967-12-04,Ministry of Finance,Clerk,2025-08-19 22:02:29.975945,active
+70,30342461,David Wanjiku,1985-08-21,Ministry of Transport,Secretary,2018-06-27 22:02:29.976022,active
+71,29142208,Michael Wairimu,1967-08-04,Ministry of Transport,Assistant Director,2019-07-24 22:02:29.976087,active
+72,29643981,Peter Ochieng,1975-08-16,Ministry of Finance,Driver,2022-11-02 22:02:29.976129,active
+73,08308799,Grace Kilonzo,1992-04-13,Ministry of Education,Secretary,2017-02-26 22:02:29.976169,active
+74,36667686,John Kilonzo,1992-10-18,Ministry of Health,Secretary,2022-01-21 22:02:29.976209,active
+75,70271159,James Wairimu,1997-10-15,Ministry of Education,Assistant Director,2016-11-25 22:02:29.976268,active
+76,99288407,Sarah Muthoni,1999-12-10,Ministry of Agriculture,Assistant Director,2025-02-19 22:02:29.976329,active
+77,70546658,Anna Wanjiku,1988-04-01,Ministry of Transport,Clerk,2019-03-15 22:02:29.976372,active
+78,85920893,Peter Wanjiku,1966-11-11,Ministry of Health,Assistant Director,2020-08-16 22:02:29.976423,active
+79,12533965,Elizabeth Oduya,1996-08-31,Ministry of Interior,Clerk,2016-10-19 22:02:29.976469,active
+80,44903498,Mary Achieng,1983-01-15,Ministry of Interior,Assistant Director,2025-06-20 22:02:29.976514,active
+81,31184665,John Kiprop,1992-09-22,Ministry of Education,Officer,2017-04-28 22:02:29.976556,active
+82,50722831,Elizabeth Kiprop,1972-05-11,Ministry of Education,Officer,2020-02-03 22:02:29.976597,active
+83,21600723,David Kilonzo,1963-05-15,Ministry of Interior,Director,2020-04-01 22:02:29.976646,active
+84,10435426,James Kilonzo,1979-08-02,Ministry of Health,Clerk,2020-10-11 22:02:29.976843,active
+85,84174831,David Kilonzo,1986-03-25,Ministry of Agriculture,Secretary,2018-03-01 22:02:29.976880,active
+86,39546078,James Njeri,1978-06-19,Ministry of Education,Director,2022-05-07 22:02:29.976905,active
+87,83733296,Grace Wanjiku,1964-12-02,Ministry of Health,Clerk,2021-04-22 22:02:29.976974,active
+88,07855531,Anna Muthoni,1995-12-23,Ministry of Interior,Clerk,2022-12-03 22:02:29.977018,active
+89,63526218,Anna Wanjiku,1991-10-04,Ministry of Agriculture,Officer,2017-02-04 22:02:29.977063,active
+90,45766566,Michael Kiprop,1968-06-26,Ministry of Interior,Assistant Director,2022-05-04 22:02:29.977095,active
+91,31160790,James Njeri,1976-04-24,Ministry of Transport,Assistant Director,2024-05-20 22:02:29.977125,active
+92,37750016,Mary Kilonzo,1978-12-27,Ministry of Transport,Director,2019-05-05 22:02:29.977161,active
+93,42714264,Michael Kiprop,1970-02-02,Ministry of Agriculture,Clerk,2026-01-23 22:02:29.977187,active
+94,29772144,David Muthoni,1982-07-25,Ministry of Education,Secretary,2019-11-19 22:02:29.977226,active
+95,88080098,Elizabeth Muthoni,1984-03-12,Ministry of Interior,Driver,2021-06-19 22:02:29.977254,active
+96,24919463,Peter Wanjiku,1971-01-01,Ministry of Agriculture,Director,2020-04-09 22:02:29.977284,active
+97,08727065,Sarah Achieng,1975-04-23,Ministry of Interior,Officer,2023-07-02 22:02:29.977323,active
+98,12117096,Grace Ochieng,1991-08-26,Ministry of Transport,Driver,2016-04-04 22:02:29.977362,active
+99,56686104,Michael Kilonzo,1984-11-30,Ministry of Finance,Secretary,2025-04-26 22:02:29.977396,active
+100,34080886,James Muthoni,1979-10-09,Ministry of Agriculture,Driver,2025-09-08 22:02:29.977545,active
+101,48634101,Anna Wanjiku,1981-06-11,Ministry of Education,Clerk,2023-05-16 22:02:29.977606,active
+102,79563937,Elizabeth Kiprop,1992-10-27,Ministry of Interior,Assistant Director,2025-05-30 22:02:29.977647,active
+103,35328961,Mary Ochieng,1987-10-20,Ministry of Finance,Assistant Director,2018-10-16 22:02:29.977684,active
+104,63593378,James Wanjiku,1987-02-05,Ministry of Transport,Secretary,2022-02-02 22:02:29.977715,active
+105,03937191,Michael Wanjiku,1981-07-27,Ministry of Agriculture,Driver,2016-03-28 22:02:29.977756,active
+106,56865116,Elizabeth Oduya,1990-02-07,Ministry of Health,Director,2022-01-23 22:02:29.977784,active
+107,62427453,Grace Njeri,1975-12-24,Ministry of Agriculture,Director,2020-12-20 22:02:29.977815,active
+108,77541168,John Kamau,1996-03-20,Ministry of Agriculture,Clerk,2018-03-04 22:02:29.977844,active
+109,88272914,Sarah Kamau,1996-08-20,Ministry of Health,Director,2025-07-20 22:02:29.977874,active
+110,33302307,Anna Oduya,1966-10-10,Ministry of Finance,Director,2018-05-05 22:02:29.977908,active
+111,87469021,Elizabeth Wairimu,1978-03-12,Ministry of Finance,Officer,2022-10-09 22:02:29.977934,active
+112,12660845,James Ochieng,1970-12-12,Ministry of Education,Assistant Director,2021-05-02 22:02:29.977962,inactive
+113,03516539,James Wairimu,1992-09-16,Ministry of Agriculture,Secretary,2025-12-02 22:02:29.977991,active
+114,34692073,Mary Ochieng,1990-08-30,Ministry of Finance,Officer,2025-08-26 22:02:29.978031,active
+115,33686941,David Wanjiku,1989-11-24,Ministry of Transport,Clerk,2022-11-10 22:02:29.978060,active
+116,27833384,John Njeri,1972-09-17,Ministry of Health,Driver,2022-06-05 22:02:29.978089,active
+117,27444931,Grace Achieng,1998-03-22,Ministry of Agriculture,Assistant Director,2017-03-01 22:02:29.978118,active
+118,04491213,Michael Kilonzo,1979-02-06,Ministry of Interior,Director,2024-04-12 22:02:29.978145,active
+119,63083929,John Wanjiku,1988-02-08,Ministry of Transport,Assistant Director,2020-05-24 22:02:29.978174,active
+120,86916700,Anna Achieng,1976-07-30,Ministry of Agriculture,Clerk,2019-05-13 22:02:29.978215,active
+121,14340133,Michael Njeri,1999-09-02,Ministry of Health,Driver,2024-01-23 22:02:29.978251,active
+122,43522492,Grace Njeri,1966-03-06,Ministry of Health,Director,2024-03-18 22:02:29.978287,active
+123,84068330,James Kilonzo,1996-11-26,Ministry of Education,Driver,2018-03-11 22:02:29.978320,active
+124,96751217,John Achieng,1983-06-03,Ministry of Finance,Director,2017-02-19 22:02:29.978363,active
+125,91803744,Peter Ochieng,1964-03-22,Ministry of Finance,Driver,2025-04-26 22:02:29.978400,active
+126,46387619,Peter Wairimu,1997-09-05,Ministry of Health,Clerk,2020-05-03 22:02:29.978435,active
+127,11373988,Michael Njeri,1986-08-29,Ministry of Agriculture,Assistant Director,2024-09-29 22:02:29.978469,active
+128,66065516,Elizabeth Achieng,1994-12-14,Ministry of Agriculture,Clerk,2016-11-22 22:02:29.978502,active
+129,80972256,John Kamau,1996-10-23,Ministry of Agriculture,Assistant Director,2018-12-13 22:02:29.978537,active
+130,94862004,Grace Kamau,1969-06-06,Ministry of Agriculture,Officer,2022-08-23 22:02:29.978612,active
+131,83933751,Sarah Kamau,1966-03-04,Ministry of Transport,Officer,2024-07-26 22:02:29.978648,active
+132,02362813,Elizabeth Achieng,1968-11-11,Ministry of Education,Director,2020-05-17 22:02:29.978683,active
+133,48403425,John Kiprop,1972-07-09,Ministry of Agriculture,Driver,2018-08-10 22:02:29.978720,active
+134,45848773,Peter Kiprop,1984-01-27,Ministry of Education,Assistant Director,2019-12-11 22:02:29.978749,active
+135,23458661,Mary Muthoni,1976-03-11,Ministry of Finance,Secretary,2022-01-18 22:02:29.978797,active
+136,71550134,Grace Oduya,1985-07-05,Ministry of Agriculture,Officer,2022-06-21 22:02:29.978832,active
+137,93368555,Grace Ochieng,1973-04-04,Ministry of Health,Assistant Director,2022-06-08 22:02:29.978864,active
+138,69577604,Elizabeth Ochieng,1970-05-16,Ministry of Health,Secretary,2020-10-05 22:02:29.978898,active
+139,16681609,Mary Njeri,1962-01-12,Ministry of Finance,Director,2024-06-13 22:02:29.978931,active
+140,42564877,James Njeri,1983-09-11,Ministry of Interior,Director,2020-04-03 22:02:29.978966,active
+141,39455686,Michael Ochieng,1980-08-17,Ministry of Education,Assistant Director,2019-11-22 22:02:29.979002,active
+142,29977644,James Kilonzo,1972-10-11,Ministry of Agriculture,Driver,2020-01-22 22:02:29.979038,active
+143,39898227,Anna Kamau,1987-07-01,Ministry of Interior,Director,2023-10-01 22:02:29.979072,active
+144,25961652,James Njeri,1986-10-10,Ministry of Health,Clerk,2021-07-07 22:02:29.979115,active
+145,34619916,Grace Kamau,1987-04-12,Ministry of Finance,Assistant Director,2022-12-12 22:02:29.979149,inactive
+146,69055799,David Muthoni,1996-07-16,Ministry of Education,Clerk,2016-10-08 22:02:29.979186,active
+147,34999805,Mary Achieng,1972-08-25,Ministry of Interior,Secretary,2020-04-08 22:02:29.979224,active
+148,49841114,Michael Oduya,1961-11-02,Ministry of Finance,Assistant Director,2019-10-13 22:02:29.979259,active
+149,61664434,Mary Oduya,2000-07-07,Ministry of Transport,Assistant Director,2023-05-14 22:02:29.979337,active
+150,03423552,Anna Njeri,1963-10-04,Ministry of Health,Director,2022-09-16 22:02:29.979369,active
+151,16987669,Anna Ochieng,1970-02-07,Ministry of Education,Director,2024-06-06 22:02:29.979396,active
+152,49379788,Sarah Ochieng,1996-03-05,Ministry of Health,Secretary,2021-02-20 22:02:29.979422,active
+153,53918925,David Achieng,1995-06-07,Ministry of Transport,Clerk,2018-07-09 22:02:29.979448,active
+154,25058454,John Wairimu,1979-10-04,Ministry of Finance,Driver,2025-11-26 22:02:29.979475,active
+155,38750309,Mary Kamau,1962-07-18,Ministry of Transport,Officer,2017-07-11 22:02:29.979617,active
+156,16793849,Peter Muthoni,1964-06-25,Ministry of Interior,Secretary,2024-08-28 22:02:29.979661,active
+157,63155720,John Kilonzo,1979-10-13,Ministry of Interior,Secretary,2021-05-23 22:02:29.979693,active
+158,58232971,Peter Ochieng,1991-11-24,Ministry of Health,Officer,2023-11-02 22:02:29.979791,active
+159,05468204,James Njeri,1991-06-06,Ministry of Health,Officer,2020-07-01 22:02:29.979825,active
+160,92955782,David Wairimu,1970-02-10,Ministry of Finance,Assistant Director,2025-06-19 22:02:29.979858,active
+161,55716503,Peter Wairimu,1974-01-06,Ministry of Transport,Director,2024-06-22 22:02:29.979888,deceased
+162,21522814,John Wairimu,1977-10-09,Ministry of Transport,Secretary,2020-03-16 22:02:29.979919,active
+163,12269807,Sarah Kiprop,1972-01-03,Ministry of Interior,Secretary,2019-05-22 22:02:29.979955,active
+164,00856229,Michael Kiprop,1969-09-28,Ministry of Education,Driver,2024-10-31 22:02:29.979985,active
+165,77967323,Michael Muthoni,1979-11-30,Ministry of Interior,Assistant Director,2022-09-09 22:02:29.980015,active
+166,25409489,Anna Achieng,1977-10-27,Ministry of Agriculture,Officer,2017-11-01 22:02:29.980042,active
+167,12954133,Sarah Kamau,1983-04-15,Ministry of Interior,Assistant Director,2023-04-06 22:02:29.980073,active
+168,74774731,James Kamau,1968-08-19,Ministry of Agriculture,Driver,2025-06-28 22:02:29.980103,active
+169,58080016,Mary Oduya,1961-08-22,Ministry of Agriculture,Director,2021-12-18 22:02:29.980134,active
+170,06996054,John Wairimu,1990-02-21,Ministry of Agriculture,Assistant Director,2025-12-15 22:02:29.980163,active
+171,56491952,Elizabeth Wairimu,1971-05-14,Ministry of Finance,Assistant Director,2017-03-26 22:02:29.980194,active
+172,33459268,John Wanjiku,1977-06-22,Ministry of Transport,Secretary,2020-10-23 22:02:29.980229,active
+173,00144758,Mary Wairimu,1998-01-06,Ministry of Education,Officer,2016-05-31 22:02:29.980255,active
+174,65296256,David Achieng,1961-11-25,Ministry of Education,Secretary,2024-07-13 22:02:29.980296,active
+175,77301283,James Achieng,1976-08-14,Ministry of Interior,Officer,2017-04-14 22:02:29.980325,active
+176,97590483,Elizabeth Ochieng,1977-02-17,Ministry of Finance,Clerk,2019-01-14 22:02:29.980353,active
+177,29439466,Mary Ochieng,1973-01-30,Ministry of Education,Driver,2025-04-28 22:02:29.980387,active
+178,01767310,Michael Kamau,1975-08-30,Ministry of Finance,Clerk,2024-08-30 22:02:29.980412,active
+179,04551055,Anna Muthoni,1961-10-08,Ministry of Transport,Director,2017-05-30 22:02:29.980440,active
+180,09995131,Michael Kilonzo,1980-12-26,Ministry of Health,Officer,2021-04-10 22:02:29.980468,active
+181,22739746,Grace Wanjiku,1966-09-10,Ministry of Health,Director,2022-06-04 22:02:29.980496,active
+182,83844865,Michael Achieng,1985-05-21,Ministry of Interior,Officer,2020-10-10 22:02:29.980523,active
+183,39926452,Peter Kilonzo,1993-11-29,Ministry of Transport,Assistant Director,2024-11-14 22:02:29.980606,active
+184,91917079,Sarah Kamau,1993-02-28,Ministry of Interior,Clerk,2016-12-18 22:02:29.980650,active
+185,87613214,Peter Wanjiku,1979-03-24,Ministry of Agriculture,Director,2019-08-15 22:02:29.980680,deceased
+186,45965738,James Ochieng,1986-10-14,Ministry of Health,Clerk,2017-07-11 22:02:29.980709,active
+187,26165669,Anna Muthoni,1965-07-05,Ministry of Health,Assistant Director,2023-08-29 22:02:29.980740,active
+188,55554375,James Oduya,1975-01-24,Ministry of Health,Director,2024-12-22 22:02:29.980770,active
+189,29087337,James Kamau,1975-03-14,Ministry of Health,Director,2018-01-19 22:02:29.980799,active
+190,63381866,David Njeri,1981-11-25,Ministry of Agriculture,Officer,2022-06-09 22:02:29.980830,active
+191,59241640,Elizabeth Njeri,1979-03-31,Ministry of Transport,Director,2026-02-05 22:02:29.980861,active
+192,72780181,Anna Njeri,1979-07-26,Ministry of Finance,Driver,2016-06-22 22:02:29.980892,active
+193,49333134,David Kilonzo,1997-12-30,Ministry of Agriculture,Clerk,2018-08-12 22:02:29.980930,active
+194,11316541,Peter Muthoni,1968-09-12,Ministry of Interior,Secretary,2018-05-16 22:02:29.980961,active
+195,99112186,Anna Kiprop,1980-08-24,Ministry of Education,Director,2019-11-07 22:02:29.980993,active
+196,54648400,Sarah Kilonzo,1962-08-01,Ministry of Education,Secretary,2022-11-29 22:02:29.981024,active
+197,14775117,Anna Wairimu,1994-02-27,Ministry of Health,Driver,2021-03-14 22:02:29.981054,active
+198,59187294,Anna Wanjiku,1978-10-29,Ministry of Health,Officer,2023-10-18 22:02:29.981084,active
+199,85376112,Sarah Kiprop,1984-01-24,Ministry of Agriculture,Assistant Director,2019-06-16 22:02:29.981146,active
+200,53722896,Mary Oduya,1999-10-05,Ministry of Transport,Clerk,2023-01-15 22:02:29.981176,active
+201,81827876,Grace Oduya,1984-05-10,Ministry of Finance,Driver,2021-07-03 22:02:29.981245,active
+202,30774768,Grace Kamau,1974-05-11,Ministry of Health,Driver,2025-02-07 22:02:29.981287,active
+203,74630524,Sarah Kamau,1972-01-04,Ministry of Finance,Assistant Director,2020-01-05 22:02:29.981317,active
+204,55436007,Grace Kiprop,1966-03-29,Ministry of Education,Director,2021-01-11 22:02:29.981347,active
+205,09261619,Michael Wanjiku,1987-06-10,Ministry of Finance,Clerk,2021-12-23 22:02:29.981376,deceased
+206,66067740,Mary Kiprop,1969-10-21,Ministry of Health,Officer,2019-06-29 22:02:29.981407,active
+207,26068941,Mary Njeri,1976-08-02,Ministry of Interior,Clerk,2024-12-28 22:02:29.981438,active
+208,38177191,James Ochieng,1961-08-12,Ministry of Interior,Officer,2021-03-19 22:02:29.981467,active
+209,32796428,David Wanjiku,1984-11-03,Ministry of Transport,Assistant Director,2021-05-02 22:02:29.981497,active
+210,31205667,John Kilonzo,1969-06-27,Ministry of Agriculture,Secretary,2024-01-13 22:02:29.981530,active
+211,72089414,Elizabeth Wanjiku,1982-05-23,Ministry of Health,Assistant Director,2022-08-07 22:02:29.981561,active
+212,18536797,John Ochieng,1963-12-22,Ministry of Finance,Officer,2025-09-13 22:02:29.981591,deceased
+213,99327744,James Wairimu,1985-11-25,Ministry of Finance,Clerk,2022-09-03 22:02:29.981622,active
+214,09913576,Mary Kilonzo,1989-03-15,Ministry of Interior,Officer,2025-07-01 22:02:29.981653,active
+215,29160661,John Oduya,1989-04-25,Ministry of Education,Director,2022-04-05 22:02:29.981683,active
+216,57711728,John Achieng,1993-07-15,Ministry of Finance,Secretary,2025-06-07 22:02:29.981714,active
+217,29645081,David Kilonzo,1992-03-09,Ministry of Agriculture,Driver,2018-01-16 22:02:29.981744,active
+218,17080039,David Kiprop,1983-05-17,Ministry of Interior,Driver,2018-10-18 22:02:29.981773,active
+219,43472035,John Oduya,1970-03-13,Ministry of Agriculture,Clerk,2021-08-26 22:02:29.981801,inactive
+220,04283502,Elizabeth Kilonzo,1990-11-02,Ministry of Education,Director,2022-01-07 22:02:29.981883,active
+221,54719720,Peter Kiprop,1970-08-03,Ministry of Finance,Driver,2016-09-25 22:02:29.981911,active
+222,60373732,Sarah Muthoni,1980-12-10,Ministry of Health,Officer,2018-03-03 22:02:29.981950,active
+223,20284847,Elizabeth Wanjiku,1981-06-24,Ministry of Interior,Director,2025-04-23 22:02:29.981980,deceased
+224,50612893,Anna Achieng,1979-05-17,Ministry of Education,Clerk,2023-11-16 22:02:29.982010,active
+225,17114313,Sarah Kamau,1973-08-07,Ministry of Finance,Clerk,2025-02-18 22:02:29.982038,active
+226,16860830,Sarah Achieng,1977-02-11,Ministry of Health,Driver,2022-10-18 22:02:29.982068,active
+227,29044724,David Wanjiku,1961-10-02,Ministry of Education,Officer,2023-12-05 22:02:29.982098,active
+228,83665280,Mary Njeri,1997-05-08,Ministry of Transport,Officer,2025-02-12 22:02:29.982127,active
+229,98304158,Peter Kamau,1962-06-15,Ministry of Interior,Director,2024-03-18 22:02:29.982155,active
+230,39241666,Grace Muthoni,1996-07-24,Ministry of Transport,Clerk,2025-03-01 22:02:29.982182,active
+231,21185687,Peter Achieng,1980-06-13,Ministry of Transport,Assistant Director,2019-10-22 22:02:29.982212,active
+232,53132870,Grace Wairimu,1975-07-25,Ministry of Agriculture,Officer,2024-05-11 22:02:29.982242,active
+233,16289092,Peter Achieng,1998-08-28,Ministry of Education,Officer,2023-07-01 22:02:29.982273,active
+234,58690795,Elizabeth Njeri,1994-09-20,Ministry of Transport,Secretary,2022-09-07 22:02:29.982308,active
+235,10060436,David Achieng,1989-12-07,Ministry of Finance,Clerk,2025-11-26 22:02:29.982339,active
+236,17115307,Peter Ochieng,1965-04-24,Ministry of Finance,Assistant Director,2024-08-14 22:02:29.982369,active
+237,97464375,Elizabeth Achieng,1970-03-14,Ministry of Agriculture,Officer,2021-11-27 22:02:29.982399,active
+238,36179939,Elizabeth Kiprop,1968-07-21,Ministry of Finance,Secretary,2023-09-03 22:02:29.982429,active
+239,61430336,Mary Achieng,1979-02-16,Ministry of Finance,Officer,2023-05-08 22:02:29.982460,active
+240,63770441,Peter Kamau,1996-07-09,Ministry of Finance,Secretary,2021-12-09 22:02:29.982490,active
+241,14866108,Michael Kiprop,1974-01-06,Ministry of Health,Clerk,2022-04-25 22:02:29.982535,active
+242,13758056,Grace Kiprop,1978-07-08,Ministry of Interior,Officer,2019-05-04 22:02:29.982586,active
+243,81121677,Michael Kilonzo,1973-02-28,Ministry of Health,Clerk,2021-09-28 22:02:29.982601,active
+244,58134266,Sarah Wanjiku,1962-04-21,Ministry of Education,Driver,2022-11-16 22:02:29.982621,active
+245,94174826,Peter Oduya,1976-02-08,Ministry of Transport,Assistant Director,2024-01-21 22:02:29.982674,active
+246,42422076,Mary Achieng,1993-07-31,Ministry of Transport,Secretary,2023-08-07 22:02:29.982707,active
+247,58845848,Grace Kilonzo,1964-06-06,Ministry of Interior,Clerk,2020-07-08 22:02:29.982747,active
+248,55591949,David Njeri,1993-08-04,Ministry of Education,Clerk,2021-05-26 22:02:29.982791,active
+249,06281537,Mary Wanjiku,1976-10-15,Ministry of Transport,Secretary,2022-06-29 22:02:29.982830,active
+250,85907571,David Oduya,1983-12-04,Ministry of Agriculture,Clerk,2024-12-18 22:02:29.982868,active
+251,51253434,Elizabeth Kamau,1962-10-09,Ministry of Finance,Director,2024-07-14 22:02:29.982906,active
+252,66438604,Michael Achieng,1962-01-31,Ministry of Finance,Assistant Director,2023-01-02 22:02:29.982943,active
+253,88692377,Anna Kilonzo,1990-05-29,Ministry of Agriculture,Driver,2025-02-23 22:02:29.982983,active
+254,12877885,David Wanjiku,1973-09-17,Ministry of Agriculture,Director,2024-08-17 22:02:29.983020,active
+255,75518200,John Achieng,1989-06-10,Ministry of Finance,Assistant Director,2016-11-29 22:02:29.983055,active
+256,43962449,Grace Ochieng,1983-04-25,Ministry of Finance,Officer,2016-10-02 22:02:29.983093,active
+257,87623159,Sarah Njeri,1988-05-13,Ministry of Finance,Driver,2021-07-22 22:02:29.983124,active
+258,58964118,Sarah Kilonzo,1985-08-04,Ministry of Finance,Driver,2018-03-12 22:02:29.983137,active
+259,64332468,Peter Ochieng,1965-05-13,Ministry of Agriculture,Driver,2016-09-09 22:02:29.983149,active
+260,85526432,Anna Kilonzo,1971-09-18,Ministry of Interior,Driver,2022-10-19 22:02:29.983170,active
+261,15208843,David Kiprop,1987-06-22,Ministry of Finance,Assistant Director,2021-06-15 22:02:29.983188,active
+262,47598376,Grace Achieng,1981-07-21,Ministry of Education,Driver,2016-04-26 22:02:29.983205,active
+263,52477599,Anna Wanjiku,1970-02-27,Ministry of Education,Driver,2016-05-17 22:02:29.983217,active
+264,37322848,Elizabeth Ochieng,1999-01-08,Ministry of Health,Director,2023-12-20 22:02:29.983229,active
+265,58320812,Peter Ochieng,1996-12-18,Ministry of Transport,Officer,2022-08-08 22:02:29.983240,active
+266,81039304,Sarah Oduya,1984-04-23,Ministry of Education,Director,2017-05-05 22:02:29.983252,active
+267,70664930,Sarah Achieng,1999-04-02,Ministry of Finance,Secretary,2024-01-05 22:02:29.983263,active
+268,00728315,Michael Oduya,1963-11-20,Ministry of Health,Assistant Director,2022-11-20 22:02:29.983279,active
+269,45546194,Sarah Oduya,1999-03-04,Ministry of Transport,Clerk,2023-08-03 22:02:29.983306,active
+270,29205177,Peter Kilonzo,1992-02-08,Ministry of Agriculture,Clerk,2019-06-28 22:02:29.983339,active
+271,96606435,Grace Oduya,1969-06-28,Ministry of Interior,Driver,2026-01-16 22:02:29.983400,active
+272,36626181,Elizabeth Wanjiku,1972-07-29,Ministry of Health,Director,2023-12-03 22:02:29.983432,active
+273,67893415,Sarah Kamau,1974-06-28,Ministry of Health,Clerk,2018-08-13 22:02:29.983461,active
+274,01549707,Michael Njeri,1979-07-14,Ministry of Finance,Assistant Director,2020-12-10 22:02:29.983488,active
+275,08883641,John Kiprop,1995-05-02,Ministry of Interior,Driver,2024-03-27 22:02:29.983519,active
+276,38927331,Peter Kamau,1972-02-21,Ministry of Transport,Driver,2016-08-10 22:02:29.983549,active
+277,44811798,Mary Muthoni,1997-09-12,Ministry of Transport,Secretary,2018-07-17 22:02:29.983578,active
+278,46768878,Grace Kamau,1965-10-15,Ministry of Transport,Director,2025-08-19 22:02:29.983606,active
+279,06085772,Anna Wairimu,1982-03-09,Ministry of Interior,Secretary,2025-01-29 22:02:29.983636,active
+280,47466188,Elizabeth Kiprop,1961-09-27,Ministry of Education,Secretary,2016-08-18 22:02:29.983674,active
+281,44173325,James Muthoni,1977-05-24,Ministry of Education,Clerk,2020-12-31 22:02:29.983738,active
+282,45043970,Peter Muthoni,1962-09-16,Ministry of Agriculture,Clerk,2016-11-20 22:02:29.983768,active
+283,06635269,Anna Kiprop,1993-12-01,Ministry of Transport,Assistant Director,2019-11-13 22:02:29.983797,active
+284,75734060,Anna Kilonzo,1983-03-03,Ministry of Finance,Driver,2024-12-15 22:02:29.983836,active
+285,01177161,Peter Njeri,1979-07-18,Ministry of Education,Driver,2022-05-11 22:02:29.983865,active
+286,14985746,James Oduya,1999-10-21,Ministry of Health,Secretary,2017-11-22 22:02:29.983895,active
+287,09845915,David Wanjiku,1976-10-05,Ministry of Agriculture,Secretary,2016-04-01 22:02:29.983924,active
+288,38466233,Michael Kamau,1993-06-11,Ministry of Education,Director,2019-05-24 22:02:29.983959,active
+289,77278796,Sarah Njeri,1986-03-23,Ministry of Finance,Driver,2022-04-11 22:02:29.983990,active
+290,91791567,Anna Wairimu,1980-06-23,Ministry of Agriculture,Driver,2018-03-09 22:02:29.984049,active
+291,47828850,David Kiprop,1988-01-25,Ministry of Education,Assistant Director,2017-09-26 22:02:29.984083,active
+292,79610725,Anna Kamau,1965-05-16,Ministry of Interior,Driver,2019-11-06 22:02:29.984114,active
+293,87527726,Peter Muthoni,1977-12-04,Ministry of Interior,Assistant Director,2019-12-16 22:02:29.984145,active
+294,07288426,Anna Ochieng,1983-02-15,Ministry of Agriculture,Officer,2017-06-11 22:02:29.984172,active
+295,71490971,John Muthoni,1972-06-06,Ministry of Finance,Officer,2024-05-05 22:02:29.984198,active
+296,52371130,Elizabeth Kilonzo,1980-11-18,Ministry of Agriculture,Secretary,2022-02-18 22:02:29.984226,active
+297,07595715,Peter Wanjiku,1975-03-30,Ministry of Education,Driver,2022-06-05 22:02:29.984254,active
+298,32964576,Mary Achieng,1979-02-02,Ministry of Interior,Secretary,2019-03-08 22:02:29.984282,active
+299,20837127,John Wairimu,1994-02-19,Ministry of Finance,Secretary,2017-02-22 22:02:29.984311,active
+300,54263009,James Wairimu,1961-07-26,Ministry of Health,Officer,2018-08-19 22:02:29.984346,active
+301,62682887,Peter Wanjiku,1991-02-17,Ministry of Education,Clerk,2020-12-31 22:02:29.984376,active
+302,70012089,Peter Muthoni,1979-04-23,Ministry of Transport,Director,2022-08-08 22:02:29.984404,active
+303,06566757,Mary Achieng,1998-05-16,Ministry of Health,Assistant Director,2017-04-28 22:02:29.984454,active
+304,66293801,Sarah Oduya,1991-02-15,Ministry of Agriculture,Assistant Director,2019-01-14 22:02:29.984486,active
+305,16977395,James Oduya,1966-03-15,Ministry of Health,Secretary,2019-06-17 22:02:29.984700,active
+306,35027729,James Oduya,1967-09-16,Ministry of Education,Secretary,2016-10-14 22:02:29.984758,active
+307,21650795,James Wanjiku,1972-11-22,Ministry of Health,Assistant Director,2025-01-17 22:02:29.984807,active
+308,15936220,Sarah Achieng,1980-09-11,Ministry of Finance,Secretary,2018-10-03 22:02:29.984843,inactive
+309,35533402,Sarah Muthoni,1972-05-02,Ministry of Finance,Officer,2018-07-12 22:02:29.984875,active
+310,78433516,Michael Oduya,1996-11-25,Ministry of Education,Assistant Director,2017-12-03 22:02:29.984914,active
+311,80005054,Elizabeth Njeri,1997-07-02,Ministry of Agriculture,Assistant Director,2020-01-20 22:02:29.984992,active
+312,85613858,David Kamau,1981-04-22,Ministry of Health,Director,2022-01-25 22:02:29.985026,active
+313,56886154,David Ochieng,1999-03-14,Ministry of Interior,Officer,2017-11-23 22:02:29.985069,active
+314,79072226,James Achieng,1976-10-15,Ministry of Transport,Clerk,2025-09-13 22:02:29.985105,active
+315,93758825,David Muthoni,1987-05-28,Ministry of Finance,Secretary,2018-10-27 22:02:29.985138,inactive
+316,80292483,Grace Ochieng,1961-07-16,Ministry of Education,Director,2024-04-16 22:02:29.985171,active
+317,25211686,Peter Achieng,1990-01-24,Ministry of Transport,Driver,2020-10-11 22:02:29.985204,active
+318,45642151,James Kiprop,1996-11-18,Ministry of Education,Clerk,2024-04-13 22:02:29.985242,active
+319,21955076,Michael Wanjiku,1969-12-07,Ministry of Agriculture,Director,2016-06-03 22:02:29.985290,active
+320,42415765,David Achieng,1998-02-22,Ministry of Agriculture,Secretary,2025-05-18 22:02:29.985323,active
+321,23128541,Mary Oduya,1980-04-18,Ministry of Agriculture,Secretary,2025-09-17 22:02:29.985362,active
+322,85706950,Peter Wairimu,1978-02-02,Ministry of Health,Driver,2020-03-16 22:02:29.985404,active
+323,49473898,Elizabeth Wanjiku,1978-04-14,Ministry of Finance,Director,2017-07-24 22:02:29.985442,active
+324,28284177,Elizabeth Wairimu,1965-12-26,Ministry of Health,Director,2018-10-22 22:02:29.985510,active
+325,28414525,Elizabeth Achieng,1985-09-25,Ministry of Interior,Director,2017-09-06 22:02:29.985543,active
+326,25515495,Peter Oduya,1995-06-14,Ministry of Interior,Clerk,2017-10-05 22:02:29.985582,active
+327,27915786,John Oduya,1976-10-29,Ministry of Interior,Clerk,2017-02-16 22:02:29.985614,active
+328,01940200,Peter Muthoni,1985-10-25,Ministry of Agriculture,Assistant Director,2018-03-03 22:02:29.985642,active
+329,90714089,James Kilonzo,1969-01-22,Ministry of Agriculture,Secretary,2020-05-13 22:02:29.985668,active
+330,66636902,Peter Achieng,1988-01-16,Ministry of Transport,Secretary,2023-11-26 22:02:29.985694,active
+331,57002893,Michael Njeri,1985-07-06,Ministry of Education,Director,2021-08-14 22:02:29.985721,active
+332,52410298,Michael Wairimu,1993-10-11,Ministry of Agriculture,Assistant Director,2018-05-13 22:02:29.985750,active
+333,43423768,John Kamau,1965-12-03,Ministry of Health,Director,2019-01-16 22:02:29.985779,active
+334,72784357,Michael Njeri,1972-10-04,Ministry of Transport,Driver,2017-10-01 22:02:29.985829,active
+335,80943829,Sarah Kamau,1990-09-27,Ministry of Education,Driver,2023-06-08 22:02:29.985858,active
+336,82226119,Grace Ochieng,1961-07-16,Ministry of Agriculture,Clerk,2016-08-21 22:02:29.985885,active
+337,46498849,James Kilonzo,1977-03-06,Ministry of Agriculture,Officer,2025-07-17 22:02:29.985916,active
+338,54903874,Mary Wairimu,1979-08-31,Ministry of Interior,Clerk,2026-01-06 22:02:29.985944,active
+339,63138122,Elizabeth Achieng,1975-11-26,Ministry of Transport,Director,2023-10-15 22:02:29.985985,active
+340,47344596,Mary Kilonzo,1993-06-01,Ministry of Agriculture,Director,2016-07-18 22:02:29.986013,active
+341,31918149,James Wairimu,1990-01-29,Ministry of Transport,Assistant Director,2023-05-03 22:02:29.986042,active
+342,55360846,Grace Achieng,1971-08-29,Ministry of Finance,Secretary,2019-11-24 22:02:29.986071,active
+343,92018915,James Oduya,2000-06-03,Ministry of Finance,Assistant Director,2022-07-03 22:02:29.986102,active
+344,64783261,David Achieng,1978-02-19,Ministry of Agriculture,Secretary,2021-08-11 22:02:29.986144,active
+345,80123226,Michael Kamau,1992-06-29,Ministry of Finance,Driver,2019-07-26 22:02:29.986185,active
+346,54181227,Mary Njeri,1967-12-12,Ministry of Health,Clerk,2025-06-07 22:02:29.986217,deceased
+347,94075916,Mary Muthoni,1973-08-22,Ministry of Education,Driver,2022-12-18 22:02:29.986257,active
+348,41510398,Grace Wairimu,1998-08-23,Ministry of Agriculture,Director,2024-08-19 22:02:29.986298,active
+349,96156655,James Kilonzo,1997-08-10,Ministry of Transport,Secretary,2023-08-08 22:02:29.986335,active
+350,84323088,Anna Kilonzo,1980-01-12,Ministry of Health,Driver,2020-08-19 22:02:29.986375,active
+351,94042203,Peter Wairimu,1978-09-30,Ministry of Education,Officer,2018-02-17 22:02:29.986413,active
+352,73324279,Michael Kilonzo,1987-03-13,Ministry of Agriculture,Assistant Director,2021-07-08 22:02:29.986452,active
+353,10114474,Anna Kiprop,1967-05-11,Ministry of Agriculture,Clerk,2024-01-24 22:02:29.986501,active
+354,92140002,Peter Kilonzo,1992-09-06,Ministry of Transport,Assistant Director,2020-12-12 22:02:29.986551,active
+355,60071235,David Njeri,1997-01-29,Ministry of Finance,Director,2016-11-10 22:02:29.986591,active
+356,09739291,Mary Wairimu,1987-11-24,Ministry of Education,Director,2021-10-14 22:02:29.986625,active
+357,63360952,Michael Njeri,1975-09-07,Ministry of Health,Driver,2023-09-15 22:02:29.986664,active
+358,92407532,John Ochieng,1992-08-04,Ministry of Transport,Driver,2019-06-18 22:02:29.986709,active
+359,17246397,John Kiprop,1975-06-27,Ministry of Education,Driver,2020-02-19 22:02:29.986743,active
+360,71297784,Sarah Kiprop,1988-10-28,Ministry of Finance,Driver,2024-08-21 22:02:29.986777,active
+361,20755455,Anna Kamau,1972-04-12,Ministry of Agriculture,Secretary,2024-05-08 22:02:29.986812,active
+362,01223063,David Kiprop,1986-01-18,Ministry of Finance,Secretary,2023-06-21 22:02:29.986850,active
+363,30981671,Michael Achieng,1977-08-28,Ministry of Finance,Clerk,2025-01-25 22:02:29.986887,active
+364,50818240,Elizabeth Muthoni,1987-07-29,Ministry of Agriculture,Secretary,2018-04-14 22:02:29.986925,active
+365,50270969,Mary Kamau,1993-04-17,Ministry of Health,Assistant Director,2019-11-22 22:02:29.986959,active
+366,78870657,Michael Wanjiku,1999-01-13,Ministry of Agriculture,Clerk,2025-01-05 22:02:29.986994,active
+367,75152617,Peter Wanjiku,1991-11-27,Ministry of Agriculture,Assistant Director,2018-08-02 22:02:29.987029,active
+368,46811431,Elizabeth Kamau,1998-08-04,Ministry of Finance,Secretary,2022-07-05 22:02:29.987064,active
+369,84683253,James Kilonzo,1975-09-01,Ministry of Transport,Director,2021-09-11 22:02:29.987109,active
+370,00201809,Sarah Achieng,1962-02-21,Ministry of Interior,Assistant Director,2019-12-10 22:02:29.987144,active
+371,55504128,Sarah Njeri,1971-07-09,Ministry of Finance,Clerk,2019-10-02 22:02:29.987181,active
+372,39777186,Elizabeth Wanjiku,1985-01-25,Ministry of Finance,Clerk,2017-12-14 22:02:29.987220,active
+373,83793849,Mary Njeri,1991-03-01,Ministry of Agriculture,Clerk,2019-01-15 22:02:29.987253,inactive
+374,73305152,John Muthoni,2000-02-03,Ministry of Agriculture,Secretary,2020-06-27 22:02:29.987283,active
+375,04713475,Michael Wanjiku,1977-03-16,Ministry of Transport,Driver,2024-09-07 22:02:29.987314,active
+376,74135595,Sarah Wanjiku,1971-12-02,Ministry of Transport,Assistant Director,2018-06-21 22:02:29.987345,active
+377,90643350,Michael Oduya,2000-10-02,Ministry of Agriculture,Director,2019-02-28 22:02:29.987379,active
+378,10813781,John Njeri,1999-03-17,Ministry of Education,Assistant Director,2025-12-29 22:02:29.987419,active
+379,38343725,Michael Wairimu,1980-08-01,Ministry of Interior,Officer,2018-05-09 22:02:29.987456,active
+380,60560127,Elizabeth Kilonzo,1963-05-25,Ministry of Interior,Clerk,2025-05-27 22:02:29.987491,active
+381,32868086,Sarah Muthoni,1981-08-08,Ministry of Interior,Clerk,2022-08-11 22:02:29.987529,active
+382,45019570,James Kilonzo,1974-08-11,Ministry of Transport,Driver,2024-05-21 22:02:29.987561,active
+383,06339920,Michael Muthoni,1996-11-12,Ministry of Health,Secretary,2023-01-03 22:02:29.987604,active
+384,23317568,Sarah Muthoni,1970-11-19,Ministry of Education,Director,2022-08-24 22:02:29.987638,inactive
+385,93521588,Michael Wairimu,1997-08-19,Ministry of Transport,Officer,2018-10-16 22:02:29.987669,active
+386,99359138,John Achieng,1996-06-15,Ministry of Transport,Director,2022-09-30 22:02:29.987699,active
+387,49892711,Elizabeth Ochieng,1971-12-11,Ministry of Agriculture,Secretary,2023-07-24 22:02:29.987727,active
+388,52007184,Anna Oduya,1995-05-04,Ministry of Transport,Director,2024-08-09 22:02:29.987755,active
+389,12499926,Sarah Njeri,1963-12-02,Ministry of Transport,Secretary,2020-08-27 22:02:29.987785,active
+390,68847687,Peter Ochieng,1998-10-25,Ministry of Agriculture,Secretary,2020-02-19 22:02:29.987856,active
+391,58754809,James Wairimu,1977-02-01,Ministry of Interior,Clerk,2019-11-23 22:02:29.987897,active
+392,37914872,David Muthoni,1973-01-16,Ministry of Health,Driver,2020-05-08 22:02:29.987933,active
+393,94605158,James Oduya,1976-12-26,Ministry of Finance,Director,2025-11-13 22:02:29.987970,active
+394,15724269,David Wanjiku,1964-12-02,Ministry of Interior,Director,2019-01-14 22:02:29.988008,deceased
+395,35375933,David Achieng,1983-11-18,Ministry of Interior,Officer,2024-04-30 22:02:29.988044,active
+396,81743746,Mary Oduya,1999-09-01,Ministry of Health,Secretary,2017-07-25 22:02:29.988079,deceased
+397,24850825,Grace Kamau,1977-09-02,Ministry of Health,Secretary,2019-06-02 22:02:29.988122,active
+398,08268210,Anna Kiprop,1967-02-01,Ministry of Health,Driver,2019-09-01 22:02:29.988154,active
+399,82904166,Elizabeth Ochieng,1992-09-29,Ministry of Education,Director,2017-09-29 22:02:29.988188,active
+400,59023304,James Wanjiku,1972-12-24,Ministry of Education,Clerk,2018-05-11 22:02:29.988222,active
+401,83422059,James Wanjiku,1980-08-10,Ministry of Interior,Secretary,2017-04-23 22:02:29.988255,active
+402,92635931,Elizabeth Kamau,1982-01-18,Ministry of Interior,Director,2020-08-16 22:02:29.988299,active
+403,88221147,Sarah Ochieng,2001-03-17,Ministry of Transport,Clerk,2022-05-28 22:02:29.988329,inactive
+404,38266203,James Achieng,1991-12-08,Ministry of Health,Driver,2022-05-30 22:02:29.988357,active
+405,37601336,Grace Kiprop,1987-01-31,Ministry of Transport,Officer,2019-02-11 22:02:29.988385,active
+406,48848905,Elizabeth Achieng,1983-06-20,Ministry of Health,Officer,2019-09-03 22:02:29.988415,active
+407,67839209,James Oduya,1984-02-06,Ministry of Transport,Officer,2019-06-23 22:02:29.988445,active
+408,17387208,Anna Kamau,1994-06-06,Ministry of Finance,Officer,2020-04-05 22:02:29.988474,active
+409,31779404,James Oduya,1968-11-17,Ministry of Transport,Driver,2016-05-07 22:02:29.988502,active
+410,57188961,John Kamau,1976-10-07,Ministry of Agriculture,Clerk,2026-02-07 22:02:29.988531,active
+411,30883817,Michael Kiprop,1984-05-12,Ministry of Finance,Driver,2023-10-18 22:02:29.988573,active
+412,31234112,John Ochieng,1983-08-24,Ministry of Health,Officer,2020-01-24 22:02:29.988604,active
+413,33172206,Anna Wairimu,1979-01-04,Ministry of Education,Clerk,2020-11-13 22:02:29.988635,active
+414,90303786,Grace Ochieng,1975-06-29,Ministry of Finance,Officer,2018-02-25 22:02:29.988665,active
+415,78097508,Grace Wanjiku,1979-06-27,Ministry of Interior,Driver,2018-03-08 22:02:29.988703,active
+416,74918231,Anna Achieng,1979-05-24,Ministry of Health,Clerk,2020-10-26 22:02:29.988739,active
+417,14823554,Mary Achieng,1983-07-04,Ministry of Health,Assistant Director,2020-03-04 22:02:29.988787,active
+418,45221402,Elizabeth Muthoni,1992-08-16,Ministry of Transport,Secretary,2017-04-27 22:02:29.988825,active
+419,36167781,Elizabeth Kamau,1974-04-13,Ministry of Health,Director,2024-03-04 22:02:29.988860,inactive
+420,34565836,John Wanjiku,1969-12-22,Ministry of Education,Secretary,2017-09-06 22:02:29.988895,active
+421,60115351,Anna Kilonzo,1984-01-26,Ministry of Interior,Assistant Director,2021-04-10 22:02:29.988933,active
+422,79956588,John Achieng,1997-04-17,Ministry of Health,Clerk,2018-04-06 22:02:29.988955,active
+423,59120456,Peter Muthoni,1976-07-11,Ministry of Agriculture,Officer,2018-09-20 22:02:29.988974,deceased
+424,11583428,David Oduya,1961-09-27,Ministry of Interior,Clerk,2024-07-14 22:02:29.988994,active
+425,74490644,Elizabeth Muthoni,1986-03-10,Ministry of Transport,Secretary,2021-05-23 22:02:29.989014,active
+426,54316582,James Kilonzo,1977-09-12,Ministry of Agriculture,Secretary,2022-01-12 22:02:29.989033,active
+427,00435907,James Kilonzo,1979-11-10,Ministry of Health,Secretary,2019-04-23 22:02:29.989055,active
+428,04790673,John Achieng,1982-08-30,Ministry of Health,Director,2021-01-21 22:02:29.989075,active
+429,54749720,Elizabeth Kilonzo,1990-05-02,Ministry of Agriculture,Assistant Director,2025-06-17 22:02:29.989100,active
+430,65562704,David Wairimu,1964-05-07,Ministry of Finance,Assistant Director,2024-08-30 22:02:29.989113,active
+431,62276976,Anna Oduya,1971-09-20,Ministry of Interior,Officer,2020-09-16 22:02:29.989125,active
+432,15099588,Peter Muthoni,1970-10-14,Ministry of Transport,Driver,2018-12-31 22:02:29.989141,active
+433,15802804,Grace Kilonzo,1980-04-24,Ministry of Agriculture,Officer,2021-11-21 22:02:29.989153,active
+434,63254273,Anna Wairimu,1988-07-27,Ministry of Health,Clerk,2020-03-10 22:02:29.989165,active
+435,69498320,Elizabeth Muthoni,1979-09-16,Ministry of Interior,Driver,2023-06-09 22:02:29.989177,active
+436,75136156,Mary Kiprop,1977-09-18,Ministry of Agriculture,Clerk,2018-06-18 22:02:29.989193,active
+437,42210096,Sarah Ochieng,1986-10-12,Ministry of Interior,Clerk,2025-03-07 22:02:29.989205,active
+438,81685986,Michael Kilonzo,1979-12-10,Ministry of Health,Driver,2021-01-23 22:02:29.989216,active
+439,92497310,John Muthoni,1976-10-22,Ministry of Health,Assistant Director,2017-01-12 22:02:29.989229,active
+440,24496141,Peter Njeri,1985-10-25,Ministry of Health,Director,2018-02-15 22:02:29.989240,active
+441,20077046,John Kiprop,1987-11-04,Ministry of Finance,Officer,2018-04-19 22:02:29.989252,active
+442,33077447,Mary Wairimu,1970-04-21,Ministry of Transport,Driver,2016-12-22 22:02:29.989264,active
+443,71593309,Mary Achieng,1982-08-24,Ministry of Finance,Clerk,2016-09-18 22:02:29.989276,deceased
+444,47610316,Mary Achieng,1980-09-20,Ministry of Interior,Director,2017-11-26 22:02:29.989288,active
+445,10092376,Grace Wairimu,1999-11-06,Ministry of Transport,Clerk,2025-09-25 22:02:29.989301,active
+446,33742659,James Oduya,1990-11-24,Ministry of Education,Clerk,2025-09-25 22:02:29.989314,active
+447,74096260,John Kilonzo,1994-01-30,Ministry of Health,Director,2019-04-18 22:02:29.989326,active
+448,15814728,Peter Achieng,1993-09-18,Ministry of Interior,Driver,2021-08-22 22:02:29.989338,active
+449,39518775,Anna Wanjiku,1966-02-06,Ministry of Education,Director,2024-04-06 22:02:29.989350,active
+450,65490086,David Kiprop,1996-06-08,Ministry of Health,Clerk,2026-01-25 22:02:29.989362,active
+451,10684876,Sarah Oduya,1986-11-07,Ministry of Agriculture,Director,2021-07-12 22:02:29.989374,active
+452,21657608,Michael Achieng,1978-01-06,Ministry of Agriculture,Officer,2023-12-30 22:02:29.989392,active
+453,15037527,Sarah Kilonzo,1963-05-25,Ministry of Health,Officer,2018-06-19 22:02:29.989415,active
+454,89419032,Michael Achieng,1985-12-06,Ministry of Transport,Clerk,2024-12-23 22:02:29.989455,deceased
+455,79174187,Elizabeth Ochieng,1974-04-22,Ministry of Education,Driver,2018-07-23 22:02:29.989486,active
+456,82122418,Mary Kamau,1984-08-30,Ministry of Health,Director,2024-07-10 22:02:29.989524,active
+457,26134132,Anna Oduya,1962-07-23,Ministry of Agriculture,Clerk,2023-01-01 22:02:29.989554,active
+458,18413867,Elizabeth Oduya,1984-05-20,Ministry of Agriculture,Officer,2025-03-06 22:02:29.989610,active
+459,45824404,Sarah Njeri,1974-05-11,Ministry of Agriculture,Officer,2019-07-07 22:02:29.989644,active
+460,99840975,Peter Wairimu,1977-01-13,Ministry of Interior,Clerk,2021-01-27 22:02:29.989677,active
+461,40764232,Mary Kiprop,1980-06-14,Ministry of Finance,Officer,2018-04-06 22:02:29.989712,active
+462,45594171,Anna Kamau,1989-05-30,Ministry of Health,Driver,2025-05-10 22:02:29.989737,active
+463,36527665,Sarah Wanjiku,1986-01-28,Ministry of Finance,Driver,2025-07-14 22:02:29.989766,active
+464,59303403,James Wanjiku,1983-09-09,Ministry of Education,Officer,2022-05-24 22:02:29.989797,inactive
+465,21495927,Sarah Achieng,1975-05-17,Ministry of Finance,Secretary,2018-07-09 22:02:29.989850,active
+466,40345845,James Kilonzo,1979-05-05,Ministry of Finance,Driver,2018-05-17 22:02:29.989882,active
+467,89084082,Mary Wanjiku,1967-11-11,Ministry of Health,Driver,2024-06-27 22:02:29.989914,active
+468,48562951,Anna Muthoni,1979-01-07,Ministry of Interior,Clerk,2022-11-17 22:02:29.989946,active
+469,10885356,Anna Kamau,1984-12-28,Ministry of Interior,Secretary,2016-09-15 22:02:29.989975,active
+470,54583723,Michael Kiprop,1967-03-16,Ministry of Finance,Director,2024-04-13 22:02:29.990009,active
+471,61511797,David Njeri,1965-12-12,Ministry of Finance,Secretary,2024-09-23 22:02:29.990029,active
+472,43276914,David Wairimu,1973-04-30,Ministry of Health,Director,2020-07-19 22:02:29.990047,active
+473,79919556,Michael Kamau,1997-02-02,Ministry of Agriculture,Driver,2024-07-01 22:02:29.990067,active
+474,77931406,Mary Kilonzo,1962-04-07,Ministry of Agriculture,Officer,2021-02-23 22:02:29.990095,active
+475,33615771,Mary Wairimu,1995-03-25,Ministry of Interior,Driver,2025-03-03 22:02:29.990136,inactive
+476,93465063,Peter Achieng,1976-09-16,Ministry of Health,Assistant Director,2022-04-13 22:02:29.990163,active
+477,39807498,Michael Oduya,1993-06-24,Ministry of Transport,Driver,2021-07-03 22:02:29.990192,active
+478,15024890,Elizabeth Muthoni,1964-10-23,Ministry of Transport,Driver,2023-01-31 22:02:29.990211,active
+479,45771135,John Kilonzo,1994-08-20,Ministry of Finance,Director,2019-11-17 22:02:29.990229,active
+480,72713661,Michael Muthoni,1968-06-11,Ministry of Interior,Driver,2023-05-28 22:02:29.990247,active
+481,07495344,Michael Kamau,2000-03-21,Ministry of Health,Assistant Director,2020-05-26 22:02:29.990258,active
+482,70251463,John Kilonzo,1975-09-17,Ministry of Interior,Assistant Director,2025-08-08 22:02:29.990269,inactive
+483,25957107,James Achieng,1996-02-24,Ministry of Interior,Assistant Director,2023-02-08 22:02:29.990280,active
+484,66058053,Grace Muthoni,1974-11-17,Ministry of Education,Clerk,2023-09-15 22:02:29.990291,active
+485,12186855,James Wanjiku,1977-12-16,Ministry of Health,Clerk,2016-12-19 22:02:29.990301,active
+486,10361495,Anna Oduya,1989-08-26,Ministry of Health,Driver,2017-01-05 22:02:29.990312,active
+487,11663294,Mary Wanjiku,1962-01-10,Ministry of Transport,Director,2025-09-02 22:02:29.990323,active
+488,10654903,John Wanjiku,1992-07-19,Ministry of Agriculture,Officer,2019-07-24 22:02:29.990334,active
+489,91308993,David Wairimu,1992-06-26,Ministry of Agriculture,Officer,2020-06-26 22:02:29.990344,active
+490,50502129,James Kiprop,2000-03-11,Ministry of Health,Officer,2020-06-29 22:02:29.990356,active
+491,84616189,Peter Njeri,1981-10-30,Ministry of Transport,Clerk,2017-08-11 22:02:29.990367,active
+492,91117750,Anna Kamau,1965-11-25,Ministry of Finance,Director,2019-06-01 22:02:29.990377,active
+493,76824948,Grace Achieng,1968-06-10,Ministry of Interior,Director,2018-08-12 22:02:29.990388,active
+494,14601451,David Wanjiku,1975-10-25,Ministry of Education,Assistant Director,2023-11-26 22:02:29.990399,active
+495,59187275,Michael Muthoni,1975-07-05,Ministry of Interior,Secretary,2021-08-12 22:02:29.990415,active
+496,95141429,John Wanjiku,1990-10-07,Ministry of Health,Director,2018-07-18 22:02:29.990431,active
+497,01633676,James Kamau,1992-12-17,Ministry of Education,Assistant Director,2018-09-22 22:02:29.990441,active
+498,45585079,Mary Muthoni,1979-04-08,Ministry of Transport,Director,2020-12-29 22:02:29.990452,active
+499,01678143,Peter Kamau,1991-10-25,Ministry of Agriculture,Driver,2020-08-24 22:02:29.990463,active
+500,66548534,Peter Ochieng,1988-04-25,Ministry of Finance,Assistant Director,2025-06-17 22:02:29.990474,active
+501,00837083,Mary Muthoni,1975-01-27,Ministry of Finance,Director,2022-03-18 22:02:29.990486,active
+502,02230681,David Kiprop,1982-10-18,Ministry of Health,Director,2018-10-09 22:02:29.990496,active
+503,85926593,Peter Achieng,1984-02-28,Ministry of Transport,Clerk,2018-05-27 22:02:29.990508,active
+504,63573634,Grace Wanjiku,1994-11-13,Ministry of Agriculture,Officer,2022-12-04 22:02:29.990519,active
+505,22586975,Elizabeth Achieng,1972-03-15,Ministry of Agriculture,Secretary,2020-10-26 22:02:29.990530,active
+506,43085263,Peter Muthoni,1971-04-27,Ministry of Agriculture,Director,2018-08-14 22:02:29.990541,active
+507,71078529,Grace Kilonzo,1998-09-26,Ministry of Agriculture,Secretary,2016-08-02 22:02:29.990551,active
+508,74565311,Michael Muthoni,1977-09-03,Ministry of Health,Driver,2023-11-13 22:02:29.990563,active
+509,82216221,John Njeri,1993-02-18,Ministry of Finance,Director,2020-09-14 22:02:29.990575,active
+510,54601128,James Oduya,1987-01-11,Ministry of Health,Driver,2020-09-12 22:02:29.990587,active
+511,70832098,Mary Muthoni,1998-12-23,Ministry of Interior,Officer,2023-07-03 22:02:29.990598,active
+512,17958992,Mary Njeri,1985-04-02,Ministry of Finance,Assistant Director,2016-10-24 22:02:29.990609,active
+513,53724119,Grace Muthoni,1971-06-10,Ministry of Agriculture,Clerk,2020-08-25 22:02:29.990621,active
+514,56154227,David Achieng,1980-04-09,Ministry of Finance,Assistant Director,2025-11-29 22:02:29.990642,active
+515,69077096,Michael Wairimu,1976-08-26,Ministry of Interior,Driver,2022-01-29 22:02:29.990654,active
+516,96524099,Michael Kilonzo,1964-11-18,Ministry of Education,Assistant Director,2023-10-16 22:02:29.990665,active
+517,81438672,Mary Kamau,1980-02-08,Ministry of Transport,Assistant Director,2018-02-07 22:02:29.990681,active
+518,49112047,James Achieng,1979-05-24,Ministry of Health,Clerk,2018-12-15 22:02:29.990692,active
+519,66714630,David Njeri,1981-11-30,Ministry of Interior,Officer,2016-08-25 22:02:29.990704,active
+520,54948115,Anna Kilonzo,1969-03-20,Ministry of Transport,Assistant Director,2024-02-09 22:02:29.990716,active
+521,33850056,Sarah Wanjiku,2000-03-19,Ministry of Education,Assistant Director,2018-04-14 22:02:29.990735,active
+522,80661915,John Wairimu,1978-09-02,Ministry of Transport,Driver,2020-08-09 22:02:29.990773,active
+523,17187241,Sarah Ochieng,1969-11-22,Ministry of Finance,Driver,2018-07-22 22:02:29.990808,active
+524,11709242,Elizabeth Kamau,1964-09-13,Ministry of Transport,Officer,2016-05-17 22:02:29.990839,active
+525,36677720,John Kiprop,1974-07-31,Ministry of Education,Director,2022-03-05 22:02:29.990867,active
+526,99957026,Michael Muthoni,1988-02-09,Ministry of Education,Secretary,2025-09-08 22:02:29.990903,active
+527,52598135,David Kilonzo,1965-12-11,Ministry of Health,Officer,2020-07-20 22:02:29.990945,active
+528,88792867,Michael Wairimu,1973-10-14,Ministry of Education,Assistant Director,2017-11-19 22:02:29.990973,active
+529,97186701,Sarah Oduya,1962-09-16,Ministry of Finance,Officer,2018-03-26 22:02:29.990999,active
+530,41844954,Mary Oduya,1966-03-21,Ministry of Health,Officer,2016-05-30 22:02:29.991109,deceased
+531,28785629,John Wairimu,1991-12-05,Ministry of Education,Director,2025-04-15 22:02:29.991157,active
+532,24032913,Mary Achieng,1967-06-04,Ministry of Health,Director,2016-10-31 22:02:29.991210,active
+533,74626306,Grace Achieng,1999-02-23,Ministry of Interior,Secretary,2024-09-12 22:02:29.991240,active
+534,20630093,Peter Kilonzo,1968-05-22,Ministry of Transport,Clerk,2025-12-01 22:02:29.991401,active
+535,81727614,Peter Kilonzo,1997-05-26,Ministry of Agriculture,Officer,2022-02-14 22:02:29.991434,active
+536,68548454,Peter Achieng,1985-10-24,Ministry of Transport,Driver,2021-05-16 22:02:29.991463,active
+537,05966795,James Wanjiku,1972-11-23,Ministry of Transport,Clerk,2017-02-27 22:02:29.991490,active
+538,41198520,Mary Kiprop,1981-10-18,Ministry of Agriculture,Director,2021-07-08 22:02:29.991522,active
+539,06522051,Grace Oduya,1992-09-13,Ministry of Transport,Clerk,2025-03-19 22:02:29.991565,active
+540,47377483,David Njeri,1968-09-03,Ministry of Interior,Secretary,2023-03-29 22:02:29.991593,active
+541,81501146,Elizabeth Kamau,1973-05-18,Ministry of Agriculture,Assistant Director,2018-05-28 22:02:29.991622,active
+542,66331010,Sarah Kiprop,1969-08-21,Ministry of Interior,Officer,2018-11-11 22:02:29.991650,active
+543,28850714,Mary Oduya,1997-05-07,Ministry of Interior,Driver,2021-02-26 22:02:29.991748,active
+544,94852580,John Wanjiku,1986-06-22,Ministry of Interior,Director,2021-06-27 22:02:29.991786,active
+545,87552445,Elizabeth Kamau,1970-07-18,Ministry of Health,Secretary,2025-12-08 22:02:29.991823,active
+546,43084449,Anna Kamau,1989-02-26,Ministry of Health,Officer,2022-12-02 22:02:29.991854,active
+547,74455698,Grace Oduya,1996-07-30,Ministry of Interior,Driver,2021-10-09 22:02:29.991887,active
+548,98677786,Michael Wanjiku,1987-12-09,Ministry of Education,Officer,2023-11-29 22:02:29.991918,active
+549,14794259,Anna Kilonzo,1975-07-19,Ministry of Education,Officer,2016-11-11 22:02:29.991948,active
+550,85831254,Anna Achieng,1992-01-11,Ministry of Agriculture,Assistant Director,2024-06-14 22:02:29.991982,active
+551,88610979,Mary Wanjiku,1992-07-09,Ministry of Agriculture,Clerk,2016-11-29 22:02:29.992013,active
+552,55112377,James Kamau,1990-07-23,Ministry of Health,Officer,2018-11-22 22:02:29.992038,active
+553,38129708,Grace Achieng,1972-09-26,Ministry of Education,Clerk,2023-03-02 22:02:29.992076,active
+554,37361742,Peter Muthoni,1997-12-21,Ministry of Transport,Secretary,2017-03-28 22:02:29.992102,active
+555,69477503,Peter Oduya,1978-08-17,Ministry of Transport,Clerk,2018-09-29 22:02:29.992129,active
+556,91599789,Peter Muthoni,1996-09-06,Ministry of Interior,Secretary,2016-05-08 22:02:29.992154,inactive
+557,37902597,Grace Njeri,1996-10-02,Ministry of Agriculture,Secretary,2018-11-02 22:02:29.992179,active
+558,43867805,Peter Oduya,1982-01-29,Ministry of Agriculture,Assistant Director,2023-10-02 22:02:29.992207,active
+559,05571075,Sarah Kilonzo,1990-04-25,Ministry of Agriculture,Clerk,2017-12-09 22:02:29.992234,active
+560,03630612,John Kamau,1974-10-29,Ministry of Education,Driver,2019-08-17 22:02:29.992269,active
+561,58655327,Elizabeth Oduya,1989-10-30,Ministry of Agriculture,Driver,2023-05-16 22:02:29.992297,active
+562,15174144,Mary Kiprop,1978-04-05,Ministry of Education,Director,2023-09-28 22:02:29.992326,inactive
+563,43555324,Peter Kamau,1988-10-25,Ministry of Transport,Driver,2021-06-22 22:02:29.992353,active
+564,81171781,Sarah Kamau,1980-03-12,Ministry of Interior,Officer,2019-11-18 22:02:29.992382,active
+565,39641501,Anna Kilonzo,2000-11-20,Ministry of Finance,Assistant Director,2020-09-12 22:02:29.992416,deceased
+566,01749321,Grace Kiprop,1966-03-01,Ministry of Finance,Clerk,2016-05-21 22:02:29.992453,active
+567,04343388,David Oduya,1981-06-14,Ministry of Transport,Director,2018-09-01 22:02:29.992483,active
+568,48376423,James Kiprop,1999-07-28,Ministry of Transport,Driver,2023-01-14 22:02:29.992511,active
+569,68757751,James Wanjiku,1968-12-19,Ministry of Agriculture,Secretary,2019-09-06 22:02:29.992539,active
+570,79575065,John Kilonzo,1992-09-21,Ministry of Education,Driver,2016-09-27 22:02:29.992565,active
+571,84864080,Peter Oduya,1977-11-10,Ministry of Agriculture,Assistant Director,2021-11-12 22:02:29.992596,active
+572,21011203,Peter Oduya,1963-08-19,Ministry of Finance,Officer,2025-11-04 22:02:29.992623,active
+573,72018298,John Njeri,1970-11-08,Ministry of Agriculture,Secretary,2023-07-01 22:02:29.992783,active
+574,47310444,Peter Njeri,1997-10-19,Ministry of Health,Assistant Director,2019-12-08 22:02:29.992818,active
+575,96257340,James Njeri,1992-07-26,Ministry of Education,Assistant Director,2020-02-02 22:02:29.992849,active
+576,97549404,Elizabeth Kilonzo,1987-05-19,Ministry of Education,Clerk,2025-06-22 22:02:29.992886,active
+577,94583365,James Kilonzo,1963-02-03,Ministry of Interior,Secretary,2019-11-01 22:02:29.992915,active
+578,00687982,James Achieng,1996-08-10,Ministry of Finance,Driver,2023-03-21 22:02:29.992934,active
+579,97263293,David Kiprop,1985-08-11,Ministry of Health,Clerk,2018-08-09 22:02:29.993084,active
+580,15643086,James Kiprop,1996-12-14,Ministry of Interior,Director,2018-08-11 22:02:29.993113,active
+581,19363889,Mary Kamau,1976-01-31,Ministry of Education,Director,2026-01-16 22:02:29.993148,active
+582,20293063,Sarah Njeri,2000-06-14,Ministry of Finance,Clerk,2023-01-01 22:02:29.993181,active
+583,47609612,James Kamau,1968-02-02,Ministry of Education,Driver,2017-11-11 22:02:29.993216,active
+584,56501025,Sarah Wairimu,1990-05-30,Ministry of Finance,Officer,2016-08-22 22:02:29.993254,active
+585,69652549,John Achieng,1978-07-26,Ministry of Transport,Assistant Director,2024-10-13 22:02:29.993287,active
+586,64378224,Grace Achieng,1961-06-25,Ministry of Education,Assistant Director,2025-03-25 22:02:29.993324,active
+587,88926991,Anna Kilonzo,1963-10-15,Ministry of Interior,Clerk,2025-11-01 22:02:29.993354,active
+588,48563212,Anna Kiprop,1994-02-12,Ministry of Agriculture,Officer,2025-05-01 22:02:29.993387,active
+589,76765000,Anna Wanjiku,1992-07-23,Ministry of Health,Director,2025-07-14 22:02:29.993415,active
+590,36065230,Peter Njeri,1995-11-01,Ministry of Interior,Secretary,2026-01-11 22:02:29.993442,active
+591,44461660,James Achieng,1984-10-08,Ministry of Health,Clerk,2026-01-04 22:02:29.993469,active
+592,50715624,Elizabeth Kamau,1968-09-15,Ministry of Education,Clerk,2025-06-21 22:02:29.993505,active
+593,15563551,Grace Kilonzo,1985-05-23,Ministry of Finance,Assistant Director,2026-01-21 22:02:29.993535,active
+594,56128503,Sarah Njeri,1992-08-30,Ministry of Finance,Officer,2018-08-29 22:02:29.993621,active
+595,46468532,Anna Oduya,1965-06-19,Ministry of Health,Director,2023-09-09 22:02:29.993658,active
+596,96642478,Peter Njeri,1977-04-11,Ministry of Health,Assistant Director,2026-01-14 22:02:29.993693,active
+597,00121570,John Njeri,1969-03-08,Ministry of Education,Officer,2023-03-18 22:02:29.993726,active
+598,73510890,David Muthoni,1987-06-15,Ministry of Health,Assistant Director,2023-10-16 22:02:29.993760,active
+599,32869998,Mary Wanjiku,1967-01-18,Ministry of Education,Officer,2023-12-31 22:02:29.993798,active
+600,56346975,James Kilonzo,1992-11-01,Ministry of Finance,Officer,2025-07-20 22:02:29.993865,active
+601,62155477,Elizabeth Wanjiku,1967-12-20,Ministry of Transport,Driver,2017-09-22 22:02:29.993884,active
+602,54433674,Michael Ochieng,1977-04-20,Ministry of Agriculture,Driver,2025-09-27 22:02:29.993901,active
+603,28422431,Anna Kilonzo,1983-04-13,Ministry of Education,Clerk,2022-11-03 22:02:29.993921,active
+604,43546444,Grace Achieng,1972-03-10,Ministry of Health,Officer,2021-03-12 22:02:29.993949,active
+605,26308567,Sarah Wanjiku,1966-01-06,Ministry of Finance,Clerk,2020-01-10 22:02:29.993974,active
+606,21338627,David Wairimu,1997-09-29,Ministry of Health,Assistant Director,2022-12-27 22:02:29.994002,active
+607,87445645,David Muthoni,1970-05-16,Ministry of Interior,Driver,2023-10-18 22:02:29.994029,active
+608,45777473,Sarah Muthoni,1992-01-22,Ministry of Interior,Director,2023-10-19 22:02:29.994069,active
+609,48018374,Anna Achieng,1970-04-16,Ministry of Transport,Driver,2017-09-16 22:02:29.994096,active
+610,47530791,Anna Ochieng,1986-06-14,Ministry of Agriculture,Secretary,2019-09-18 22:02:29.994123,active
+611,89235115,Grace Kilonzo,1965-01-01,Ministry of Health,Driver,2019-12-13 22:02:29.994150,active
+612,18601932,Michael Wairimu,1964-01-27,Ministry of Health,Assistant Director,2020-05-02 22:02:29.994196,active
+613,03939147,Peter Njeri,1966-06-20,Ministry of Education,Assistant Director,2021-04-20 22:02:29.994233,active
+614,86153274,Sarah Kiprop,2000-11-21,Ministry of Transport,Clerk,2016-11-25 22:02:29.994255,active
+615,38598457,Michael Kamau,1975-02-19,Ministry of Interior,Assistant Director,2021-10-06 22:02:29.994274,active
+616,68128749,David Ochieng,1965-02-03,Ministry of Interior,Clerk,2023-06-18 22:02:29.994292,active
+617,81856079,Grace Muthoni,2000-12-10,Ministry of Agriculture,Clerk,2022-01-05 22:02:29.994311,active
+618,01734254,Mary Kamau,1976-07-05,Ministry of Interior,Director,2016-07-20 22:02:29.994330,active
+619,10271644,Mary Wairimu,1987-07-16,Ministry of Interior,Director,2024-07-29 22:02:29.994348,active
+620,42186117,David Wanjiku,1988-02-11,Ministry of Health,Driver,2023-01-31 22:02:29.994373,active
+621,13206268,James Wanjiku,1976-11-20,Ministry of Finance,Director,2025-07-24 22:02:29.994402,active
+622,50322910,John Kiprop,1974-10-01,Ministry of Education,Driver,2018-08-24 22:02:29.994425,active
+623,09086705,Anna Achieng,1983-09-28,Ministry of Education,Secretary,2023-10-29 22:02:29.994445,active
+624,93421306,John Muthoni,1969-10-12,Ministry of Education,Clerk,2018-10-08 22:02:29.994465,active
+625,86302359,Mary Wairimu,1992-11-26,Ministry of Agriculture,Officer,2023-04-29 22:02:29.994477,active
+626,95966963,Anna Kamau,1963-12-22,Ministry of Health,Secretary,2019-08-03 22:02:29.994490,active
+627,45757007,Mary Kilonzo,1970-09-22,Ministry of Transport,Officer,2019-03-14 22:02:29.994501,active
+628,01423627,Grace Achieng,1966-08-23,Ministry of Finance,Driver,2017-04-28 22:02:29.994512,active
+629,75962083,Sarah Njeri,1982-10-31,Ministry of Interior,Officer,2017-02-28 22:02:29.994523,active
+630,67633408,Mary Njeri,1963-05-11,Ministry of Education,Officer,2024-09-27 22:02:29.994534,active
+631,05892073,Sarah Njeri,1978-03-23,Ministry of Agriculture,Officer,2022-10-01 22:02:29.994549,active
+632,24627093,David Kamau,1978-12-02,Ministry of Agriculture,Secretary,2017-11-27 22:02:29.994560,active
+633,41947409,Michael Ochieng,1982-10-01,Ministry of Agriculture,Driver,2024-03-06 22:02:29.994571,active
+634,24436014,David Njeri,1961-06-10,Ministry of Agriculture,Driver,2018-01-05 22:02:29.994582,inactive
+635,34437339,Mary Muthoni,1996-08-25,Ministry of Health,Director,2019-10-22 22:02:29.994594,active
+636,17977376,Anna Kiprop,1987-04-18,Ministry of Transport,Driver,2023-05-20 22:02:29.994606,active
+637,20866662,Grace Oduya,1971-06-10,Ministry of Agriculture,Secretary,2018-09-19 22:02:29.994619,active
+638,80769359,James Njeri,1996-04-16,Ministry of Education,Director,2023-04-25 22:02:29.994631,active
+639,65585779,Mary Wanjiku,1986-09-15,Ministry of Finance,Officer,2023-02-18 22:02:29.994642,inactive
+640,79339800,Peter Wairimu,1977-12-08,Ministry of Finance,Driver,2021-04-25 22:02:29.994654,active
+641,13711948,David Njeri,1963-08-20,Ministry of Education,Officer,2023-03-29 22:02:29.994665,active
+642,98491600,Mary Kilonzo,1963-11-05,Ministry of Health,Secretary,2023-07-08 22:02:29.994675,active
+643,46107059,Mary Njeri,1982-02-26,Ministry of Health,Director,2019-05-22 22:02:29.994686,active
+644,59247636,Anna Achieng,1993-12-04,Ministry of Finance,Driver,2021-09-05 22:02:29.994697,active
+645,30331467,David Kiprop,1985-05-02,Ministry of Agriculture,Assistant Director,2018-04-22 22:02:29.994713,active
+646,72468560,Anna Kiprop,1986-08-11,Ministry of Health,Driver,2022-07-01 22:02:29.994725,active
+647,62477399,Grace Wanjiku,1990-08-17,Ministry of Finance,Secretary,2023-12-17 22:02:29.994735,active
+648,78877040,James Kamau,1967-12-29,Ministry of Transport,Clerk,2020-09-28 22:02:29.994747,active
+649,62276047,David Achieng,1997-05-10,Ministry of Finance,Officer,2018-01-31 22:02:29.994757,active
+650,24811570,Anna Njeri,1998-07-09,Ministry of Agriculture,Clerk,2018-12-05 22:02:29.994769,active
+651,39776794,Sarah Njeri,1971-08-19,Ministry of Finance,Clerk,2024-11-24 22:02:29.994784,active
+652,07971389,Elizabeth Kiprop,1973-09-12,Ministry of Agriculture,Secretary,2024-01-08 22:02:29.994795,active
+653,89336756,Sarah Wanjiku,1977-01-28,Ministry of Agriculture,Director,2022-08-09 22:02:29.994805,active
+654,19844616,John Ochieng,1974-01-26,Ministry of Agriculture,Driver,2024-10-06 22:02:29.994816,active
+655,28562290,Anna Oduya,1994-05-15,Ministry of Education,Driver,2017-01-22 22:02:29.994827,active
+656,27978728,David Kiprop,1983-03-06,Ministry of Finance,Director,2018-07-19 22:02:29.994838,active
+657,43307297,James Muthoni,1965-03-01,Ministry of Finance,Secretary,2016-06-09 22:02:29.994848,active
+658,88741162,David Njeri,1969-12-29,Ministry of Interior,Officer,2017-11-26 22:02:29.994860,active
+659,63817839,David Kiprop,1965-02-11,Ministry of Transport,Officer,2025-07-24 22:02:29.994871,active
+660,15341721,Peter Kamau,1973-05-17,Ministry of Agriculture,Officer,2018-10-30 22:02:29.994883,inactive
+661,77960483,Grace Achieng,1961-09-27,Ministry of Health,Clerk,2024-10-12 22:02:29.994894,active
+662,46505527,Elizabeth Oduya,1976-08-15,Ministry of Interior,Driver,2021-04-14 22:02:29.994905,active
+663,21378547,Peter Wairimu,1993-12-13,Ministry of Agriculture,Director,2025-06-07 22:02:29.994915,active
+664,55771798,David Ochieng,1989-01-24,Ministry of Health,Secretary,2021-02-18 22:02:29.994926,active
+665,81121580,Mary Wairimu,1973-03-18,Ministry of Agriculture,Officer,2021-05-28 22:02:29.994937,active
+666,96209925,David Ochieng,1980-11-17,Ministry of Finance,Secretary,2022-03-14 22:02:29.994953,active
+667,65660018,Sarah Oduya,1985-05-06,Ministry of Education,Secretary,2022-02-14 22:02:29.994998,active
+668,27452614,Michael Muthoni,1998-11-09,Ministry of Education,Secretary,2023-11-12 22:02:29.995016,inactive
+669,07961368,Elizabeth Oduya,1978-01-19,Ministry of Education,Assistant Director,2017-04-25 22:02:29.995034,active
+670,40601150,Mary Achieng,1997-08-14,Ministry of Finance,Officer,2016-05-28 22:02:29.995056,active
+671,72092971,James Kilonzo,1984-10-23,Ministry of Transport,Clerk,2020-03-20 22:02:29.995067,active
+672,35220037,David Achieng,1993-06-30,Ministry of Interior,Secretary,2019-12-18 22:02:29.995078,active
+673,58410511,Peter Ochieng,1990-09-03,Ministry of Health,Driver,2018-12-24 22:02:29.995088,active
+674,97267197,James Kilonzo,1972-04-19,Ministry of Transport,Secretary,2018-02-03 22:02:29.995103,active
+675,88389430,Mary Wanjiku,1990-06-15,Ministry of Health,Officer,2019-09-12 22:02:29.995115,active
+676,07548945,David Kamau,1981-03-04,Ministry of Interior,Driver,2020-03-06 22:02:29.995138,deceased
+677,64697777,Sarah Wairimu,1988-08-14,Ministry of Health,Secretary,2021-02-12 22:02:29.995168,active
+678,96852085,John Muthoni,1981-01-30,Ministry of Education,Assistant Director,2024-11-17 22:02:29.995196,active
+679,36888242,John Ochieng,1977-01-03,Ministry of Finance,Driver,2020-05-14 22:02:29.995225,active
+680,80464363,Anna Wanjiku,1961-06-25,Ministry of Interior,Officer,2021-08-22 22:02:29.995256,active
+681,31405114,David Kilonzo,1970-04-24,Ministry of Transport,Assistant Director,2022-10-17 22:02:29.995293,active
+682,38529641,Peter Kiprop,1975-08-20,Ministry of Interior,Officer,2024-11-27 22:02:29.995325,active
+683,10379114,Michael Wanjiku,1978-02-08,Ministry of Agriculture,Director,2017-03-06 22:02:29.995363,active
+684,61773778,David Wanjiku,1999-07-23,Ministry of Health,Officer,2024-05-27 22:02:29.995396,active
+685,30608450,Grace Kilonzo,1972-07-22,Ministry of Health,Director,2023-05-16 22:02:29.995408,active
+686,67121276,Peter Njeri,1980-03-20,Ministry of Health,Driver,2017-12-16 22:02:29.995420,active
+687,51956210,Sarah Oduya,1978-04-25,Ministry of Agriculture,Officer,2025-02-16 22:02:29.995434,active
+688,83579240,Peter Kiprop,1973-06-09,Ministry of Finance,Assistant Director,2023-01-01 22:02:29.995445,active
+689,97281063,Michael Kamau,1972-06-22,Ministry of Agriculture,Clerk,2021-04-26 22:02:29.995455,active
+690,19330058,Anna Achieng,1990-11-27,Ministry of Finance,Driver,2017-06-01 22:02:29.995470,active
+691,56225016,Elizabeth Wanjiku,1962-12-01,Ministry of Interior,Officer,2023-12-26 22:02:29.995480,active
+692,79053792,David Kiprop,1966-05-21,Ministry of Transport,Secretary,2018-03-03 22:02:29.995491,active
+693,28899847,Peter Wanjiku,1980-07-29,Ministry of Agriculture,Secretary,2017-04-12 22:02:29.995502,active
+694,05610576,Peter Kamau,1988-08-23,Ministry of Agriculture,Clerk,2024-04-17 22:02:29.995513,active
+695,45536205,Elizabeth Kiprop,1996-06-01,Ministry of Agriculture,Director,2020-07-01 22:02:29.995524,active
+696,75327510,Sarah Kilonzo,1962-11-02,Ministry of Education,Assistant Director,2024-08-28 22:02:29.995534,active
+697,27628503,Elizabeth Achieng,1974-04-01,Ministry of Interior,Secretary,2023-03-10 22:02:29.995545,active
+698,74630882,Michael Oduya,1971-07-05,Ministry of Health,Secretary,2018-10-11 22:02:29.995555,active
+699,97717368,Elizabeth Wairimu,1969-07-07,Ministry of Transport,Officer,2022-07-06 22:02:29.995565,active
+700,25871273,Grace Wanjiku,1981-02-05,Ministry of Transport,Officer,2017-01-01 22:02:29.995577,active
+701,81476011,Peter Ochieng,1968-10-13,Ministry of Education,Clerk,2021-05-14 22:02:29.995587,active
+702,29915786,Peter Muthoni,1962-02-07,Ministry of Health,Driver,2025-08-28 22:02:29.995598,active
+703,17295707,James Achieng,1995-05-12,Ministry of Health,Officer,2024-08-02 22:02:29.995609,active
+704,45413106,James Wanjiku,1962-02-14,Ministry of Health,Clerk,2020-01-16 22:02:29.995619,active
+705,25819041,Michael Njeri,1998-02-12,Ministry of Interior,Director,2018-06-13 22:02:29.995630,active
+706,88111193,Elizabeth Achieng,1966-01-02,Ministry of Health,Clerk,2019-05-15 22:02:29.995640,active
+707,14314866,Michael Achieng,1996-04-07,Ministry of Finance,Director,2018-09-23 22:02:29.995651,active
+708,32977897,David Achieng,1967-03-08,Ministry of Transport,Driver,2017-03-19 22:02:29.995661,active
+709,74059209,David Muthoni,1975-05-16,Ministry of Transport,Director,2020-10-01 22:02:29.995685,active
+710,64738624,Grace Wairimu,1982-08-11,Ministry of Agriculture,Secretary,2016-12-08 22:02:29.995713,active
+711,20757820,Anna Kiprop,1969-05-26,Ministry of Health,Assistant Director,2019-11-20 22:02:29.995744,deceased
+712,41193871,Grace Oduya,1994-08-30,Ministry of Agriculture,Director,2023-06-06 22:02:29.995764,active
+713,22716176,Peter Achieng,1963-06-09,Ministry of Health,Driver,2019-08-17 22:02:29.995790,active
+714,08803005,Peter Oduya,1991-11-15,Ministry of Transport,Driver,2024-07-30 22:02:29.995822,active
+715,76243762,David Kiprop,1996-06-30,Ministry of Health,Secretary,2017-09-22 22:02:29.995859,active
+716,11349472,Elizabeth Wairimu,1973-07-05,Ministry of Education,Director,2024-05-22 22:02:29.995893,active
+717,20397403,James Ochieng,1994-12-02,Ministry of Interior,Director,2020-10-17 22:02:29.995929,active
+718,36818611,Mary Achieng,1985-05-21,Ministry of Finance,Clerk,2023-06-18 22:02:29.995962,active
+719,25057356,John Njeri,1972-01-13,Ministry of Agriculture,Secretary,2025-08-24 22:02:29.995994,active
+720,57039032,Peter Wairimu,1969-01-24,Ministry of Transport,Driver,2022-02-27 22:02:29.996026,active
+721,97047181,Elizabeth Muthoni,1980-05-04,Ministry of Health,Assistant Director,2024-05-04 22:02:29.996041,active
+722,14807886,David Wairimu,1981-11-29,Ministry of Interior,Secretary,2018-11-04 22:02:29.996052,active
+723,57412690,Peter Njeri,1969-08-15,Ministry of Agriculture,Secretary,2025-04-22 22:02:29.996063,active
+724,95900738,Mary Kamau,1965-01-13,Ministry of Finance,Officer,2022-11-01 22:02:29.996074,active
+725,12301724,Michael Kamau,1987-04-09,Ministry of Education,Clerk,2019-10-09 22:02:29.996086,active
+726,43246645,Elizabeth Achieng,1976-03-18,Ministry of Interior,Director,2020-06-22 22:02:29.996097,active
+727,48909076,James Kiprop,1967-06-15,Ministry of Health,Assistant Director,2021-12-07 22:02:29.996107,active
+728,13034046,Grace Wanjiku,1964-09-14,Ministry of Interior,Clerk,2021-09-12 22:02:29.996118,active
+729,71339474,Michael Kamau,1962-10-21,Ministry of Education,Director,2024-07-07 22:02:29.996136,active
+730,63063934,Grace Njeri,1963-06-09,Ministry of Health,Driver,2021-05-28 22:02:29.996151,active
+731,26004278,James Njeri,1988-01-16,Ministry of Finance,Officer,2016-11-01 22:02:29.996162,active
+732,08492194,James Oduya,1999-11-15,Ministry of Transport,Assistant Director,2018-05-18 22:02:29.996175,active
+733,58581751,Anna Kiprop,1967-04-17,Ministry of Transport,Officer,2020-07-19 22:02:29.996193,active
+734,81945048,David Kamau,1986-10-25,Ministry of Agriculture,Clerk,2025-09-27 22:02:29.996225,active
+735,29451339,Elizabeth Kiprop,1976-01-28,Ministry of Finance,Clerk,2022-10-06 22:02:29.996238,active
+736,85866443,James Muthoni,1982-03-10,Ministry of Finance,Clerk,2024-03-05 22:02:29.996248,active
+737,43514266,Michael Ochieng,1998-10-07,Ministry of Health,Clerk,2017-02-09 22:02:29.996259,active
+738,80091765,Grace Wairimu,1984-07-04,Ministry of Health,Driver,2022-11-24 22:02:29.996270,active
+739,82751893,Grace Muthoni,1997-07-27,Ministry of Interior,Driver,2017-05-08 22:02:29.996281,active
+740,70322828,Peter Njeri,1961-06-10,Ministry of Transport,Clerk,2025-12-22 22:02:29.996291,active
+741,07857315,Peter Njeri,1983-06-28,Ministry of Transport,Officer,2019-03-28 22:02:29.996302,active
+742,68851691,Anna Wairimu,1967-08-11,Ministry of Education,Clerk,2018-03-09 22:02:29.996312,active
+743,85678625,Anna Njeri,1965-01-01,Ministry of Health,Director,2026-01-07 22:02:29.996323,active
+744,65079037,David Kamau,1986-08-21,Ministry of Finance,Officer,2023-06-18 22:02:29.996333,active
+745,62187832,John Kilonzo,1964-08-04,Ministry of Education,Driver,2025-11-21 22:02:29.996343,active
+746,65145128,Mary Wanjiku,1981-01-11,Ministry of Finance,Officer,2021-10-07 22:02:29.996355,active
+747,17446248,Grace Oduya,1968-06-18,Ministry of Health,Officer,2018-10-02 22:02:29.996365,inactive
+748,56099465,David Wairimu,1990-12-03,Ministry of Health,Officer,2019-05-09 22:02:29.996388,active
+749,00518123,Sarah Wanjiku,1990-05-13,Ministry of Education,Assistant Director,2023-01-30 22:02:29.996412,active
+750,49352745,Peter Njeri,1971-04-10,Ministry of Education,Driver,2016-08-29 22:02:29.996433,active
+751,82357379,Grace Muthoni,1996-07-25,Ministry of Transport,Secretary,2017-10-08 22:02:29.996467,active
+752,23131388,Grace Oduya,1996-10-29,Ministry of Agriculture,Assistant Director,2019-07-27 22:02:29.996493,active
+753,46895318,Peter Oduya,1975-07-29,Ministry of Health,Officer,2018-10-13 22:02:29.996520,active
+754,31306725,Anna Njeri,1983-09-22,Ministry of Transport,Assistant Director,2019-05-27 22:02:29.996547,active
+755,22579865,Peter Muthoni,1973-12-23,Ministry of Finance,Officer,2023-12-09 22:02:29.996575,active
+756,04021465,Sarah Ochieng,1962-02-15,Ministry of Health,Driver,2017-05-13 22:02:29.996602,active
+757,89928489,John Achieng,1987-01-18,Ministry of Health,Director,2025-01-30 22:02:29.996628,active
+758,84333074,John Muthoni,1973-03-16,Ministry of Transport,Director,2016-08-18 22:02:29.996654,active
+759,69891281,Anna Muthoni,1970-04-28,Ministry of Health,Officer,2018-01-11 22:02:29.996680,active
+760,93999827,Mary Kiprop,1999-02-19,Ministry of Health,Assistant Director,2022-06-16 22:02:29.996706,active
+761,67369513,David Ochieng,1996-10-05,Ministry of Transport,Driver,2021-02-19 22:02:29.996734,active
+762,65244274,Mary Kilonzo,1991-11-26,Ministry of Interior,Clerk,2022-03-11 22:02:29.996766,active
+763,58672090,John Njeri,1979-12-27,Ministry of Transport,Officer,2020-09-05 22:02:29.996792,active
+764,12558734,David Wairimu,1965-07-01,Ministry of Education,Officer,2022-01-26 22:02:29.996819,active
+765,34624046,Elizabeth Wanjiku,1967-03-01,Ministry of Health,Driver,2024-11-29 22:02:29.996847,active
+766,28106429,Mary Achieng,1978-07-10,Ministry of Education,Director,2020-07-08 22:02:29.996873,active
+767,43430391,Sarah Muthoni,1968-05-02,Ministry of Finance,Secretary,2019-05-03 22:02:29.996900,active
+768,44669200,Michael Njeri,1963-11-28,Ministry of Health,Assistant Director,2023-08-11 22:02:29.996934,active
+769,86432864,David Njeri,1975-03-04,Ministry of Finance,Driver,2019-06-18 22:02:29.996967,active
+770,20196786,David Achieng,1988-07-06,Ministry of Education,Officer,2022-06-04 22:02:29.997042,active
+771,81043120,John Ochieng,1975-05-09,Ministry of Transport,Secretary,2026-02-19 22:02:29.997069,active
+772,42185985,David Oduya,1992-04-06,Ministry of Health,Assistant Director,2017-02-18 22:02:29.997103,active
+773,74792430,Anna Kilonzo,1989-08-30,Ministry of Agriculture,Driver,2016-07-15 22:02:29.997130,active
+774,88425614,Sarah Oduya,1975-07-21,Ministry of Health,Officer,2019-09-03 22:02:29.997156,active
+775,79371969,James Kamau,2000-09-27,Ministry of Agriculture,Officer,2023-03-05 22:02:29.997186,active
+776,93359215,Anna Ochieng,1966-03-11,Ministry of Transport,Secretary,2017-04-05 22:02:29.997212,active
+777,72946419,Elizabeth Wairimu,1987-10-30,Ministry of Finance,Director,2022-12-01 22:02:29.997238,active
+778,02428140,Anna Kiprop,1963-04-09,Ministry of Education,Assistant Director,2016-04-17 22:02:29.997265,active
+779,28671029,Sarah Muthoni,1984-09-01,Ministry of Health,Assistant Director,2023-09-11 22:02:29.997291,active
+780,09263398,Michael Ochieng,1973-09-11,Ministry of Agriculture,Director,2018-07-15 22:02:29.997318,active
+781,88172413,Michael Ochieng,1998-05-02,Ministry of Transport,Secretary,2024-02-03 22:02:29.997344,active
+782,38414397,Grace Achieng,1978-05-15,Ministry of Transport,Director,2020-12-22 22:02:29.997372,active
+783,05947632,James Achieng,1966-05-13,Ministry of Agriculture,Secretary,2016-04-21 22:02:29.997399,inactive
+784,27340884,John Wanjiku,1963-06-18,Ministry of Interior,Clerk,2022-05-30 22:02:29.997426,active
+785,58568155,John Njeri,1981-11-29,Ministry of Agriculture,Driver,2020-08-05 22:02:29.997454,active
+786,18616798,Elizabeth Njeri,1965-11-10,Ministry of Health,Officer,2019-05-18 22:02:29.997482,active
+787,85210539,Michael Muthoni,1980-08-11,Ministry of Education,Officer,2016-09-16 22:02:29.997516,active
+788,82646110,David Njeri,1968-02-07,Ministry of Interior,Driver,2020-01-07 22:02:29.997543,active
+789,24215323,Mary Kamau,1977-12-09,Ministry of Transport,Officer,2025-11-01 22:02:29.997569,active
+790,21350664,Anna Oduya,1979-12-24,Ministry of Interior,Director,2023-01-16 22:02:29.997596,active
+791,01582955,David Oduya,1975-05-05,Ministry of Interior,Secretary,2022-05-06 22:02:29.997622,active
+792,48176908,Grace Muthoni,1999-10-02,Ministry of Agriculture,Driver,2024-02-16 22:02:29.997649,active
+793,59751393,Elizabeth Muthoni,1963-12-23,Ministry of Health,Driver,2024-05-13 22:02:29.997675,active
+794,26463279,Sarah Wanjiku,1997-03-29,Ministry of Education,Driver,2021-11-03 22:02:29.997710,inactive
+795,74061807,Elizabeth Kiprop,1998-03-11,Ministry of Finance,Clerk,2018-04-25 22:02:29.997734,active
+796,41651462,David Muthoni,1993-10-21,Ministry of Education,Clerk,2019-08-15 22:02:29.997752,active
+797,09001075,Mary Achieng,1968-09-06,Ministry of Interior,Driver,2018-12-12 22:02:29.997771,active
+798,51285388,Mary Kamau,1978-05-13,Ministry of Transport,Clerk,2019-10-07 22:02:29.997790,active
+799,07212632,Michael Kilonzo,1976-11-18,Ministry of Finance,Clerk,2016-05-13 22:02:29.997808,active
+800,89058953,John Wairimu,1989-02-26,Ministry of Health,Secretary,2020-11-12 22:02:29.997819,active
+801,99604280,Sarah Wairimu,1993-12-03,Ministry of Finance,Driver,2016-04-19 22:02:29.997831,active
+802,04856883,Mary Muthoni,1985-03-08,Ministry of Agriculture,Clerk,2019-12-19 22:02:29.997842,active
+803,41714234,Sarah Kiprop,1998-07-02,Ministry of Health,Officer,2020-02-27 22:02:29.997853,inactive
+804,63604331,Peter Wairimu,1966-10-13,Ministry of Transport,Clerk,2019-03-31 22:02:29.997864,active
+805,93140252,James Ochieng,1963-02-08,Ministry of Health,Driver,2023-05-07 22:02:29.997875,active
+806,80110362,Michael Oduya,1985-07-03,Ministry of Transport,Driver,2024-10-10 22:02:29.997886,active
+807,60927888,Grace Kilonzo,1998-11-27,Ministry of Agriculture,Assistant Director,2016-05-27 22:02:29.997901,active
+808,65265097,Elizabeth Kamau,1972-06-16,Ministry of Education,Officer,2016-09-17 22:02:29.997911,active
+809,92723819,Grace Kamau,1999-05-16,Ministry of Health,Director,2016-10-08 22:02:29.997922,active
+810,02380264,Peter Muthoni,1979-01-09,Ministry of Education,Officer,2021-11-23 22:02:29.997932,active
+811,14035306,Anna Kilonzo,1993-08-30,Ministry of Agriculture,Officer,2017-08-28 22:02:29.997943,active
+812,07687978,James Muthoni,1999-05-08,Ministry of Interior,Assistant Director,2016-07-09 22:02:29.997953,inactive
+813,95477294,Sarah Oduya,1997-07-23,Ministry of Finance,Driver,2023-01-27 22:02:29.997964,active
+814,02533636,Elizabeth Kiprop,1966-03-30,Ministry of Agriculture,Driver,2022-07-20 22:02:29.997974,active
+815,88400036,James Njeri,1977-08-10,Ministry of Agriculture,Clerk,2023-01-18 22:02:29.997988,active
+816,85942724,Sarah Oduya,1967-02-23,Ministry of Agriculture,Driver,2025-08-04 22:02:29.997999,active
+817,26154352,Michael Kilonzo,1961-12-02,Ministry of Finance,Secretary,2018-02-03 22:02:29.998011,active
+818,02151025,Peter Wanjiku,1986-12-07,Ministry of Finance,Officer,2025-11-14 22:02:29.998022,active
+819,37346496,David Achieng,1963-01-22,Ministry of Education,Secretary,2025-11-11 22:02:29.998033,active
+820,12377779,Peter Ochieng,1962-07-30,Ministry of Interior,Officer,2021-11-16 22:02:29.998043,active
+821,76999596,Peter Wairimu,1990-07-30,Ministry of Agriculture,Clerk,2019-05-05 22:02:29.998054,active
+822,45428222,Anna Njeri,1979-06-30,Ministry of Interior,Clerk,2018-05-18 22:02:29.998065,active
+823,27833596,Elizabeth Njeri,1979-03-22,Ministry of Transport,Officer,2019-10-06 22:02:29.998077,active
+824,89929666,Michael Achieng,1973-10-27,Ministry of Health,Director,2021-06-05 22:02:29.998088,active
+825,51481141,Peter Kilonzo,1991-11-16,Ministry of Interior,Director,2017-10-26 22:02:29.998100,active
+826,18801055,Peter Muthoni,1975-06-10,Ministry of Transport,Driver,2019-11-26 22:02:29.998114,active
+827,22383617,Mary Achieng,1999-03-31,Ministry of Transport,Driver,2021-02-07 22:02:29.998125,active
+828,74777758,James Wanjiku,1967-05-12,Ministry of Health,Secretary,2019-07-01 22:02:29.998136,active
+829,36345590,Michael Kamau,1974-11-29,Ministry of Agriculture,Secretary,2020-04-04 22:02:29.998148,active
+830,58433118,Sarah Muthoni,1982-01-10,Ministry of Agriculture,Secretary,2022-08-16 22:02:29.998159,active
+831,02124829,Elizabeth Wanjiku,1998-03-25,Ministry of Interior,Assistant Director,2024-07-26 22:02:29.998171,active
+832,05515085,Sarah Kiprop,1980-10-18,Ministry of Health,Assistant Director,2023-11-14 22:02:29.998182,active
+833,29441497,Mary Kamau,1996-10-21,Ministry of Transport,Assistant Director,2025-03-05 22:02:29.998192,active
+834,89713077,Anna Oduya,1981-07-17,Ministry of Finance,Director,2019-01-28 22:02:29.998203,active
+835,76068017,James Achieng,1968-11-19,Ministry of Agriculture,Driver,2016-10-03 22:02:29.998214,active
+836,80601396,Michael Kamau,1967-04-30,Ministry of Education,Driver,2020-07-30 22:02:29.998229,active
+837,21898700,James Ochieng,1969-08-11,Ministry of Education,Clerk,2021-06-17 22:02:29.998240,active
+838,66623598,Sarah Kilonzo,1987-12-23,Ministry of Transport,Driver,2021-10-01 22:02:29.998260,active
+839,55229874,Grace Achieng,1971-03-01,Ministry of Transport,Clerk,2024-03-04 22:02:29.998290,active
+840,43167748,Grace Ochieng,1977-09-29,Ministry of Education,Clerk,2022-11-20 22:02:29.998315,active
+841,22845364,Grace Muthoni,1977-03-18,Ministry of Health,Assistant Director,2020-09-14 22:02:29.998327,active
+842,73834512,Mary Ochieng,1985-09-08,Ministry of Education,Secretary,2020-02-05 22:02:29.998338,active
+843,07807975,John Wairimu,1969-09-08,Ministry of Agriculture,Officer,2024-05-21 22:02:29.998350,active
+844,83721345,Sarah Kiprop,1962-09-19,Ministry of Health,Secretary,2024-12-31 22:02:29.998362,active
+845,57020660,Mary Muthoni,1987-06-20,Ministry of Education,Driver,2016-04-26 22:02:29.998373,active
+846,20077408,Elizabeth Oduya,1965-02-04,Ministry of Agriculture,Director,2023-12-21 22:02:29.998390,active
+847,88747340,Elizabeth Kamau,1976-04-29,Ministry of Transport,Clerk,2023-08-28 22:02:29.998402,active
+848,95495204,Peter Achieng,1991-10-06,Ministry of Interior,Clerk,2021-01-28 22:02:29.998414,active
+849,29323563,Mary Wanjiku,1983-09-11,Ministry of Education,Director,2019-06-30 22:02:29.998425,active
+850,21647527,Michael Muthoni,1973-09-22,Ministry of Finance,Officer,2025-09-27 22:02:29.998438,active
+851,35406775,Anna Njeri,1974-02-20,Ministry of Interior,Director,2020-05-18 22:02:29.998450,active
+852,57794010,James Wanjiku,1967-12-02,Ministry of Transport,Clerk,2025-09-17 22:02:29.998462,active
+853,84651840,Mary Muthoni,2001-01-28,Ministry of Interior,Driver,2023-02-09 22:02:29.998474,inactive
+854,56361526,Anna Wairimu,1985-06-09,Ministry of Transport,Director,2023-10-15 22:02:29.998489,active
+855,99781580,Peter Oduya,1967-04-15,Ministry of Health,Clerk,2022-08-26 22:02:29.998501,active
+856,71040650,James Njeri,1975-01-24,Ministry of Health,Officer,2023-01-26 22:02:29.998513,active
+857,29473795,Sarah Wanjiku,1984-12-18,Ministry of Health,Driver,2023-09-21 22:02:29.998528,active
+858,22175737,Elizabeth Ochieng,1972-05-10,Ministry of Interior,Secretary,2018-08-26 22:02:29.998544,active
+859,92022961,Grace Kiprop,1974-03-14,Ministry of Health,Officer,2020-05-30 22:02:29.998556,active
+860,84437237,Grace Achieng,1973-09-26,Ministry of Agriculture,Assistant Director,2020-03-13 22:02:29.998569,active
+861,06216214,Grace Kamau,1989-01-22,Ministry of Finance,Driver,2024-10-19 22:02:29.998580,active
+862,54303467,Sarah Ochieng,1983-08-26,Ministry of Education,Director,2021-12-14 22:02:29.998613,active
+863,17045030,Anna Kilonzo,1981-05-16,Ministry of Health,Secretary,2023-02-01 22:02:29.998631,active
+864,02406269,John Kamau,2001-02-19,Ministry of Interior,Director,2020-08-25 22:02:29.998645,active
+865,17651367,David Oduya,1964-08-02,Ministry of Health,Clerk,2021-03-05 22:02:29.998662,active
+866,60059160,Anna Oduya,1997-06-24,Ministry of Agriculture,Driver,2022-01-15 22:02:29.998675,active
+867,59486085,Michael Wanjiku,1968-03-04,Ministry of Health,Assistant Director,2019-04-29 22:02:29.998686,active
+868,15178023,Anna Kamau,1983-12-27,Ministry of Interior,Clerk,2019-10-19 22:02:29.998699,active
+869,90910360,David Kiprop,1969-12-20,Ministry of Finance,Director,2025-03-28 22:02:29.998714,active
+870,89369877,Michael Kiprop,1976-06-08,Ministry of Finance,Officer,2023-01-08 22:02:29.998741,active
+871,13218126,Michael Wanjiku,1980-11-09,Ministry of Agriculture,Assistant Director,2022-03-28 22:02:29.998754,active
+872,75861951,Elizabeth Njeri,2000-12-30,Ministry of Transport,Assistant Director,2018-11-26 22:02:29.998765,active
+873,87265870,Sarah Kilonzo,1969-12-31,Ministry of Finance,Clerk,2024-11-08 22:02:29.998777,active
+874,56443569,Anna Wanjiku,1986-06-09,Ministry of Health,Officer,2021-06-03 22:02:29.998789,active
+875,43913157,Grace Ochieng,1979-07-10,Ministry of Agriculture,Driver,2021-04-09 22:02:29.998802,active
+876,74276440,Sarah Wairimu,1965-08-02,Ministry of Transport,Assistant Director,2019-09-03 22:02:29.998813,active
+877,40598991,Elizabeth Oduya,1966-06-20,Ministry of Finance,Clerk,2025-02-18 22:02:29.998825,active
+878,37841018,Michael Kilonzo,1964-06-27,Ministry of Education,Officer,2021-04-02 22:02:29.998837,active
+879,02683434,Peter Njeri,1997-10-06,Ministry of Interior,Director,2016-10-28 22:02:29.998853,active
+880,42933933,Michael Muthoni,1985-02-19,Ministry of Agriculture,Clerk,2022-04-05 22:02:29.998865,active
+881,47526733,John Ochieng,1985-03-23,Ministry of Transport,Clerk,2018-11-28 22:02:29.998877,active
+882,24030311,Michael Muthoni,1988-04-07,Ministry of Transport,Clerk,2023-03-22 22:02:29.998895,active
+883,94168406,Mary Muthoni,1993-05-24,Ministry of Health,Officer,2022-07-28 22:02:29.998926,active
+884,15606640,Peter Kilonzo,1990-12-09,Ministry of Health,Secretary,2017-02-05 22:02:29.998955,inactive
+885,84343537,Peter Wairimu,1991-08-22,Ministry of Interior,Clerk,2024-06-18 22:02:29.998997,active
+886,09725684,Grace Kilonzo,1962-11-13,Ministry of Transport,Director,2022-01-12 22:02:29.999046,active
+887,05346702,Michael Achieng,1977-12-11,Ministry of Transport,Assistant Director,2022-10-23 22:02:29.999084,active
+888,65307200,David Kamau,1978-07-04,Ministry of Finance,Assistant Director,2021-01-04 22:02:29.999121,active
+889,62887540,Anna Kiprop,1967-02-21,Ministry of Interior,Driver,2017-01-14 22:02:29.999156,active
+890,83909740,Michael Wanjiku,1994-09-22,Ministry of Transport,Clerk,2017-04-01 22:02:29.999193,active
+891,12358273,Grace Njeri,1991-09-07,Ministry of Transport,Assistant Director,2017-10-09 22:02:29.999214,inactive
+892,61503120,Sarah Kiprop,1992-07-14,Ministry of Interior,Officer,2023-01-25 22:02:29.999233,active
+893,25932030,Michael Ochieng,1994-05-01,Ministry of Agriculture,Director,2019-01-11 22:02:29.999253,active
+894,55453381,Grace Njeri,1982-07-20,Ministry of Education,Driver,2021-10-10 22:02:29.999273,active
+895,20896532,James Achieng,1973-06-05,Ministry of Finance,Director,2018-08-02 22:02:29.999294,inactive
+896,41565477,Michael Wairimu,1991-01-07,Ministry of Education,Director,2020-02-14 22:02:29.999314,active
+897,16802951,David Muthoni,1983-04-06,Ministry of Finance,Officer,2021-06-17 22:02:29.999338,active
+898,92766666,James Wairimu,1982-07-24,Ministry of Education,Director,2020-08-07 22:02:29.999361,active
+899,72918408,Grace Oduya,1988-08-03,Ministry of Health,Director,2019-08-23 22:02:29.999382,active
+900,69466169,Elizabeth Ochieng,1990-07-17,Ministry of Health,Assistant Director,2019-04-24 22:02:29.999407,active
+901,25403786,James Wairimu,1995-10-16,Ministry of Education,Director,2022-01-04 22:02:29.999419,active
+902,72471100,Elizabeth Kamau,1979-08-19,Ministry of Interior,Secretary,2021-03-04 22:02:29.999431,active
+903,97951639,David Njeri,1979-10-02,Ministry of Health,Clerk,2017-10-02 22:02:29.999443,active
+904,06898042,James Wanjiku,1989-11-20,Ministry of Agriculture,Driver,2020-02-28 22:02:29.999458,active
+905,74808870,Peter Wairimu,1986-06-06,Ministry of Transport,Director,2017-04-26 22:02:29.999470,active
+906,11287114,Anna Oduya,1997-10-08,Ministry of Transport,Officer,2023-03-08 22:02:29.999481,active
+907,06084222,Grace Achieng,1992-09-30,Ministry of Interior,Assistant Director,2019-10-11 22:02:29.999493,active
+908,20150857,Michael Oduya,1983-12-19,Ministry of Finance,Director,2018-02-25 22:02:29.999505,active
+909,42761236,John Njeri,1984-08-03,Ministry of Education,Secretary,2026-01-05 22:02:29.999520,active
+910,27794613,David Ochieng,1995-05-11,Ministry of Finance,Secretary,2021-12-13 22:02:29.999542,active
+911,39684436,Mary Achieng,1970-04-06,Ministry of Education,Officer,2024-06-19 22:02:29.999575,active
+912,27763499,James Njeri,1990-11-29,Ministry of Finance,Driver,2025-10-12 22:02:29.999608,deceased
+913,30305578,John Kamau,1983-12-05,Ministry of Education,Officer,2023-04-12 22:02:29.999626,active
+914,71982719,Michael Wairimu,1972-05-14,Ministry of Interior,Officer,2017-12-04 22:02:29.999638,active
+915,80950255,Grace Wanjiku,1982-09-27,Ministry of Health,Assistant Director,2017-04-16 22:02:29.999650,active
+916,61101524,Elizabeth Kiprop,1984-07-11,Ministry of Health,Driver,2021-03-08 22:02:29.999661,active
+917,71864076,Grace Oduya,1974-05-31,Ministry of Transport,Secretary,2022-12-19 22:02:29.999673,active
+918,92822534,David Kamau,1961-07-15,Ministry of Agriculture,Director,2020-08-03 22:02:29.999685,active
+919,10439465,David Njeri,1992-05-28,Ministry of Education,Officer,2022-09-14 22:02:29.999696,active
+920,53513651,David Njeri,1991-11-29,Ministry of Education,Officer,2019-04-22 22:02:29.999708,active
+921,63545472,Michael Kamau,1998-08-16,Ministry of Finance,Assistant Director,2024-07-10 22:02:29.999727,active
+922,37833570,Peter Kiprop,1999-12-30,Ministry of Finance,Driver,2017-02-12 22:02:29.999738,inactive
+923,14282628,John Achieng,1978-05-13,Ministry of Transport,Assistant Director,2019-11-22 22:02:29.999749,active
+924,51258123,Grace Ochieng,1980-01-22,Ministry of Health,Driver,2021-10-10 22:02:29.999765,active
+925,69426316,Michael Wairimu,1976-01-16,Ministry of Finance,Clerk,2020-11-09 22:02:29.999781,active
+926,17374112,Sarah Wairimu,1964-10-16,Ministry of Education,Assistant Director,2019-09-23 22:02:29.999792,active
+927,56586178,Anna Achieng,1997-06-15,Ministry of Transport,Driver,2023-09-28 22:02:29.999804,inactive
+928,14436727,John Oduya,1966-01-15,Ministry of Transport,Director,2021-09-14 22:02:29.999815,active
+929,87809359,James Achieng,1992-11-09,Ministry of Transport,Assistant Director,2019-09-14 22:02:29.999826,active
+930,30005115,Mary Ochieng,1998-02-24,Ministry of Agriculture,Driver,2024-01-04 22:02:29.999838,active
+931,77424876,Mary Oduya,1987-03-04,Ministry of Finance,Director,2020-03-25 22:02:29.999849,active
+932,77984263,John Njeri,1974-02-28,Ministry of Education,Assistant Director,2016-07-21 22:02:29.999860,active
+933,26346753,Elizabeth Oduya,1968-10-28,Ministry of Education,Officer,2022-09-09 22:02:29.999872,active
+934,10687593,Anna Njeri,1987-08-02,Ministry of Education,Assistant Director,2024-04-26 22:02:29.999884,active
+935,42923184,Peter Kiprop,1979-01-08,Ministry of Interior,Driver,2023-10-23 22:02:29.999895,active
+936,34323801,Elizabeth Wairimu,1966-02-20,Ministry of Education,Clerk,2020-08-30 22:02:29.999907,active
+937,73942054,James Wanjiku,1999-01-17,Ministry of Health,Clerk,2021-11-20 22:02:29.999918,active
+938,84839848,Michael Njeri,2001-03-27,Ministry of Health,Driver,2018-12-06 22:02:29.999930,active
+939,88097808,David Ochieng,1961-08-24,Ministry of Agriculture,Officer,2024-07-29 22:02:29.999942,active
+940,67088634,David Muthoni,1968-03-02,Ministry of Agriculture,Officer,2017-10-29 22:02:29.999975,active
+941,86397024,Anna Kilonzo,1986-02-18,Ministry of Health,Clerk,2022-06-06 22:02:29.999990,active
+942,04714577,David Oduya,1965-04-11,Ministry of Finance,Officer,2025-02-11 22:02:30.000006,active
+943,40944848,John Kilonzo,1980-04-24,Ministry of Finance,Officer,2022-07-12 22:02:30.000022,active
+944,63674781,Sarah Wairimu,1966-06-19,Ministry of Education,Officer,2018-10-03 22:02:30.000033,active
+945,00481216,Anna Kamau,1987-12-28,Ministry of Agriculture,Secretary,2019-09-04 22:02:30.000045,active
+946,92833178,Peter Kiprop,1993-01-08,Ministry of Education,Clerk,2024-07-18 22:02:30.000056,active
+947,68230481,Elizabeth Muthoni,1979-05-07,Ministry of Education,Director,2019-03-08 22:02:30.000067,active
+948,24765391,Anna Kamau,1992-02-19,Ministry of Transport,Driver,2025-01-24 22:02:30.000079,active
+949,63503691,Sarah Kamau,1994-06-16,Ministry of Health,Secretary,2018-02-26 22:02:30.000100,active
+950,28349085,Peter Wairimu,1969-01-24,Ministry of Interior,Officer,2017-06-12 22:02:30.000129,active
+951,07361858,Anna Wairimu,1970-06-27,Ministry of Agriculture,Officer,2021-12-13 22:02:30.000163,active
+952,16682975,Elizabeth Muthoni,1995-08-02,Ministry of Finance,Clerk,2021-08-27 22:02:30.000202,active
+953,29984190,Michael Wairimu,1987-12-25,Ministry of Education,Driver,2019-04-10 22:02:30.000240,active
+954,50714199,Sarah Muthoni,1992-09-15,Ministry of Interior,Director,2021-10-06 22:02:30.000276,active
+955,52329147,Elizabeth Oduya,1969-07-03,Ministry of Education,Driver,2023-01-22 22:02:30.000292,active
+956,70131646,Michael Wanjiku,1982-11-29,Ministry of Agriculture,Director,2024-06-04 22:02:30.000304,active
+957,09932938,Mary Kamau,1978-04-20,Ministry of Education,Driver,2018-05-24 22:02:30.000316,active
+958,84250798,Sarah Kamau,1994-09-20,Ministry of Transport,Director,2025-07-06 22:02:30.000328,active
+959,68272254,Michael Achieng,1964-08-06,Ministry of Health,Driver,2017-02-09 22:02:30.000339,active
+960,45242984,Elizabeth Ochieng,1976-04-18,Ministry of Agriculture,Driver,2021-11-09 22:02:30.000351,deceased
+961,01860092,Elizabeth Ochieng,1978-02-19,Ministry of Transport,Driver,2017-10-20 22:02:30.000362,active
+962,06448038,Peter Kiprop,1969-11-29,Ministry of Education,Clerk,2019-01-29 22:02:30.000374,active
+963,90987828,Anna Achieng,2000-03-11,Ministry of Education,Assistant Director,2021-02-23 22:02:30.000391,active
+964,73667158,Anna Muthoni,1991-05-22,Ministry of Education,Director,2016-07-17 22:02:30.000407,active
+965,03589339,Mary Muthoni,1973-10-13,Ministry of Transport,Driver,2024-01-23 22:02:30.000418,active
+966,72843431,David Achieng,1961-11-29,Ministry of Education,Secretary,2022-09-01 22:02:30.000430,deceased
+967,97575361,Mary Ochieng,1997-11-02,Ministry of Interior,Director,2016-08-04 22:02:30.000441,active
+968,27539198,Michael Ochieng,1984-01-24,Ministry of Health,Assistant Director,2023-08-18 22:02:30.000452,active
+969,40562489,Sarah Njeri,1978-11-17,Ministry of Education,Officer,2026-01-04 22:02:30.000464,active
+970,29844591,David Wairimu,1984-06-29,Ministry of Interior,Secretary,2021-10-22 22:02:30.000476,active
+971,77982399,Anna Wairimu,1975-07-20,Ministry of Interior,Officer,2022-07-17 22:02:30.000487,active
+972,89251975,Grace Wairimu,1973-10-21,Ministry of Agriculture,Officer,2018-01-27 22:02:30.000499,active
+973,37982284,Grace Kamau,1984-11-25,Ministry of Health,Officer,2025-11-25 22:02:30.000510,active
+974,55038160,Michael Ochieng,1971-05-08,Ministry of Interior,Clerk,2018-02-23 22:02:30.000528,active
+975,54713636,Michael Achieng,1970-07-28,Ministry of Agriculture,Director,2024-07-13 22:02:30.000541,active
+976,79589075,Mary Ochieng,1963-10-26,Ministry of Transport,Driver,2024-05-04 22:02:30.000552,active
+977,72671164,Mary Achieng,1964-11-01,Ministry of Transport,Secretary,2018-04-15 22:02:30.000564,active
+978,93461303,Peter Kilonzo,1981-04-01,Ministry of Education,Assistant Director,2021-08-24 22:02:30.000576,active
+979,23604028,John Wairimu,1963-08-22,Ministry of Finance,Clerk,2024-04-04 22:02:30.000587,active
+980,09033853,Mary Oduya,1968-10-22,Ministry of Agriculture,Director,2024-02-10 22:02:30.000598,active
+981,59061314,David Wairimu,1967-03-24,Ministry of Transport,Clerk,2019-03-04 22:02:30.000610,active
+982,05998323,David Ochieng,1981-12-31,Ministry of Health,Director,2023-12-25 22:02:30.000625,active
+983,69999534,Mary Wairimu,1963-11-22,Ministry of Education,Assistant Director,2024-07-24 22:02:30.000637,active
+984,28143998,Elizabeth Wanjiku,1995-03-01,Ministry of Health,Driver,2018-10-21 22:02:30.000649,active
+985,35553523,Grace Njeri,1972-12-26,Ministry of Interior,Director,2021-08-13 22:02:30.000986,active
+986,40015639,Michael Kiprop,1982-05-13,Ministry of Health,Officer,2025-02-23 22:02:30.001002,active
+987,35956750,Michael Muthoni,1968-10-19,Ministry of Agriculture,Clerk,2016-11-28 22:02:30.001014,active
+988,88751369,Mary Kamau,1999-04-01,Ministry of Education,Driver,2022-07-23 22:02:30.001043,active
+989,02260926,Michael Kiprop,1997-06-05,Ministry of Interior,Assistant Director,2024-02-29 22:02:30.001055,active
+990,98380126,Peter Ochieng,1989-08-30,Ministry of Interior,Assistant Director,2023-11-07 22:02:30.001072,active
+991,96940838,Sarah Kamau,1971-05-28,Ministry of Health,Driver,2018-05-20 22:02:30.001084,active
+992,36462619,Grace Wanjiku,1968-08-08,Ministry of Finance,Officer,2017-11-06 22:02:30.001095,active
+993,26935251,Mary Muthoni,1994-03-02,Ministry of Education,Clerk,2019-12-05 22:02:30.001106,active
+994,82504103,Mary Wanjiku,1970-12-09,Ministry of Agriculture,Assistant Director,2021-03-27 22:02:30.001128,active
+995,74765977,John Ochieng,1961-11-04,Ministry of Education,Assistant Director,2016-07-05 22:02:30.001148,active
+996,99326312,Mary Njeri,1968-08-17,Ministry of Education,Assistant Director,2018-10-08 22:02:30.001159,active
+997,70486215,Anna Kiprop,1965-09-22,Ministry of Health,Director,2020-05-04 22:02:30.001170,active
+998,56193112,Peter Kiprop,1983-10-08,Ministry of Transport,Secretary,2024-10-21 22:02:30.001181,active
+999,87050845,Peter Kilonzo,1988-09-05,Ministry of Transport,Director,2017-10-04 22:02:30.001193,active
+1000,24296484,Anna Njeri,1967-01-18,Ministry of Interior,Driver,2024-03-11 22:02:30.001205,active
+1001,08268210,Anna Kiprop,1967-02-01,Ministry of Health,Driver,2019-09-01 22:02:29.988154,active
+1002,37322848,Elizabeth Ochieng,1999-01-08,Ministry of Health,Director,2023-12-20 22:02:29.983229,active
+1003,06898042,James Wanjiku,1989-11-20,Ministry of Agriculture,Driver,2020-02-28 22:02:29.999458,active
+1004,77967323,Michael Muthoni,1979-11-30,Ministry of Interior,Assistant Director,2022-09-09 22:02:29.980015,active
+1005,90643350,Michael Oduya,2000-10-02,Ministry of Agriculture,Director,2019-02-28 22:02:29.987379,active
+1006,84333074,John Muthoni,1973-03-16,Ministry of Transport,Director,2016-08-18 22:02:29.996654,active
+1007,39856591,David Kilonzo,1965-11-21,Ministry of Health,Driver,2019-12-11 22:02:29.973820,active
+1008,71593309,Mary Achieng,1982-08-24,Ministry of Finance,Clerk,2016-09-18 22:02:29.989276,active
+1009,51481141,Peter Kilonzo,1991-11-16,Ministry of Interior,Director,2017-10-26 22:02:29.998100,active
+1010,15936220,Sarah Achieng,1980-09-11,Ministry of Finance,Secretary,2018-10-03 22:02:29.984843,active
+1011,49841114,Michael Oduya,1961-11-02,Ministry of Finance,Assistant Director,2019-10-13 22:02:29.979259,active
+1012,95939158,Sarah Wanjiku,1989-02-21,Ministry of Finance,Driver,2019-06-01 22:02:29.974934,active
+1013,61511797,David Njeri,1965-12-12,Ministry of Finance,Secretary,2024-09-23 22:02:29.990029,active
+1014,60115351,Anna Kilonzo,1984-01-26,Ministry of Interior,Assistant Director,2021-04-10 22:02:29.988933,active
+1015,13034046,Grace Wanjiku,1964-09-14,Ministry of Interior,Clerk,2021-09-12 22:02:29.996118,active
+1016,25403786,James Wairimu,1995-10-16,Ministry of Education,Director,2022-01-04 22:02:29.999419,active
+1017,69477503,Peter Oduya,1978-08-17,Ministry of Transport,Clerk,2018-09-29 22:02:29.992129,active
+1018,87265870,Sarah Kilonzo,1969-12-31,Ministry of Finance,Clerk,2024-11-08 22:02:29.998777,active
+1019,16289092,Peter Achieng,1998-08-28,Ministry of Education,Officer,2023-07-01 22:02:29.982273,active
+1020,31234112,John Ochieng,1983-08-24,Ministry of Health,Officer,2020-01-24 22:02:29.988604,active
+1021,80972256,John Kamau,1996-10-23,Ministry of Agriculture,Assistant Director,2018-12-13 22:02:29.978537,active
+1022,06216214,Grace Kamau,1989-01-22,Ministry of Finance,Driver,2024-10-19 22:02:29.998580,active
+1023,98491600,Mary Kilonzo,1963-11-05,Ministry of Health,Secretary,2023-07-08 22:02:29.994675,active
+1024,01223063,David Kiprop,1986-01-18,Ministry of Finance,Secretary,2023-06-21 22:02:29.986850,active
+1025,09913576,Mary Kilonzo,1989-03-15,Ministry of Interior,Officer,2025-07-01 22:02:29.981653,active
+1026,74918231,Anna Achieng,1979-05-24,Ministry of Health,Clerk,2020-10-26 22:02:29.988739,active
+1027,15099588,Peter Muthoni,1970-10-14,Ministry of Transport,Driver,2018-12-31 22:02:29.989141,active
+1028,74808870,Peter Wairimu,1986-06-06,Ministry of Transport,Director,2017-04-26 22:02:29.999470,active
+1029,04790673,John Achieng,1982-08-30,Ministry of Health,Director,2021-01-21 22:02:29.989075,active
+1030,43276914,David Wairimu,1973-04-30,Ministry of Health,Director,2020-07-19 22:02:29.990047,active
+1031,23131388,Grace Oduya,1996-10-29,Ministry of Agriculture,Assistant Director,2019-07-27 22:02:29.996493,active
+1032,59303403,James Wanjiku,1983-09-09,Ministry of Education,Officer,2022-05-24 22:02:29.989797,active
+1033,79174187,Elizabeth Ochieng,1974-04-22,Ministry of Education,Driver,2018-07-23 22:02:29.989486,active
+1034,08268210,Anna Kiprop,1967-02-01,Ministry of Health,Driver,2019-09-01 22:02:29.988154,active
+1035,33615771,Mary Wairimu,1995-03-25,Ministry of Interior,Driver,2025-03-03 22:02:29.990136,active
+1036,83793849,Mary Njeri,1991-03-01,Ministry of Agriculture,Clerk,2019-01-15 22:02:29.987253,active
+1037,54181227,Mary Njeri,1967-12-12,Ministry of Health,Clerk,2025-06-07 22:02:29.986217,active
+1038,72784357,Michael Njeri,1972-10-04,Ministry of Transport,Driver,2017-10-01 22:02:29.985829,active
+1039,38529641,Peter Kiprop,1975-08-20,Ministry of Interior,Officer,2024-11-27 22:02:29.995325,active
+1040,31779404,James Oduya,1968-11-17,Ministry of Transport,Driver,2016-05-07 22:02:29.988502,active
+1041,93368555,Grace Ochieng,1973-04-04,Ministry of Health,Assistant Director,2022-06-08 22:02:29.978864,active
+1042,07857315,Peter Njeri,1983-06-28,Ministry of Transport,Officer,2019-03-28 22:02:29.996302,active
+1043,28850714,Mary Oduya,1997-05-07,Ministry of Interior,Driver,2021-02-26 22:02:29.991748,active
+1044,72089414,Elizabeth Wanjiku,1982-05-23,Ministry of Health,Assistant Director,2022-08-07 22:02:29.981561,active
+1045,66438604,Michael Achieng,1962-01-31,Ministry of Finance,Assistant Director,2023-01-02 22:02:29.982943,active
+1046,20284847,Elizabeth Wanjiku,1981-06-24,Ministry of Interior,Director,2025-04-23 22:02:29.981980,active
+1047,63063934,Grace Njeri,1963-06-09,Ministry of Health,Driver,2021-05-28 22:02:29.996151,active
+1048,54648400,Sarah Kilonzo,1962-08-01,Ministry of Education,Secretary,2022-11-29 22:02:29.981024,active
+1049,47609612,James Kamau,1968-02-02,Ministry of Education,Driver,2017-11-11 22:02:29.993216,active
+1050,53722896,Mary Oduya,1999-10-05,Ministry of Transport,Clerk,2023-01-15 22:02:29.981176,active

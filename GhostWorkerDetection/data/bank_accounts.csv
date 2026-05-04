@@ -1,0 +1,1051 @@
+employee_id,account_number,bank_name,account_type
+1,6566334004,Kenya Commercial Bank,checking
+2,0599566737,Absa Bank,checking
+3,7472989368,Standard Chartered,checking
+4,2195318103,Kenya Commercial Bank,checking
+5,5261790543,Equity Bank,checking
+6,7708724491,Equity Bank,checking
+7,8458899196,Equity Bank,savings
+8,0075677386,Cooperative Bank,savings
+9,1943528820,Standard Chartered,savings
+10,9895128739,Cooperative Bank,savings
+11,8550729769,Equity Bank,savings
+12,3700059064,Absa Bank,savings
+13,0558821013,Absa Bank,checking
+14,2314000800,Cooperative Bank,savings
+15,2394304916,Equity Bank,checking
+16,8610377857,Standard Chartered,checking
+17,9844430540,Equity Bank,savings
+18,5667052212,Cooperative Bank,checking
+19,8074725809,Standard Chartered,checking
+20,7067343315,Standard Chartered,checking
+21,3132312105,Cooperative Bank,savings
+22,2344104671,Standard Chartered,checking
+23,6363323270,Standard Chartered,checking
+24,6559586819,Kenya Commercial Bank,savings
+25,4169073701,Equity Bank,checking
+26,6346829063,Absa Bank,checking
+27,5229128902,Standard Chartered,checking
+28,1014721402,Cooperative Bank,savings
+29,0233459862,Kenya Commercial Bank,savings
+30,0729845795,Cooperative Bank,checking
+31,1425191049,Equity Bank,savings
+32,8968071308,Kenya Commercial Bank,savings
+33,2727188408,Cooperative Bank,savings
+34,3862031059,Kenya Commercial Bank,savings
+35,0176273106,Cooperative Bank,savings
+36,4969732217,Kenya Commercial Bank,savings
+37,1666737475,Cooperative Bank,checking
+38,7939416352,Standard Chartered,checking
+39,1115585697,Cooperative Bank,savings
+40,0083875586,Absa Bank,savings
+41,7893274429,Standard Chartered,checking
+42,5048005893,Standard Chartered,checking
+43,7488457859,Cooperative Bank,checking
+44,1182482976,Kenya Commercial Bank,savings
+45,0869287441,Equity Bank,checking
+46,8142672362,Standard Chartered,checking
+47,6559945194,Absa Bank,checking
+48,7376736878,Equity Bank,checking
+49,7486884128,Cooperative Bank,savings
+50,5289414877,Cooperative Bank,savings
+51,9330520100,Equity Bank,savings
+52,6072651957,Equity Bank,checking
+53,8471632926,Absa Bank,savings
+54,1496750910,Absa Bank,savings
+55,7016295957,Cooperative Bank,savings
+56,0941015504,Kenya Commercial Bank,checking
+57,6848911419,Kenya Commercial Bank,checking
+58,0916696865,Absa Bank,savings
+59,0176273106,Absa Bank,savings
+60,5601758932,Cooperative Bank,checking
+61,1288985434,Absa Bank,savings
+62,1855788203,Equity Bank,checking
+63,2046465736,Cooperative Bank,savings
+64,5032849366,Equity Bank,checking
+65,4351713925,Cooperative Bank,savings
+66,6914369625,Cooperative Bank,savings
+67,8973205666,Standard Chartered,checking
+68,4690384692,Kenya Commercial Bank,checking
+69,6463409228,Absa Bank,checking
+70,6518994042,Absa Bank,savings
+71,0543598910,Equity Bank,savings
+72,2341341080,Standard Chartered,checking
+73,5571271730,Standard Chartered,savings
+74,3454662290,Equity Bank,checking
+75,1537566947,Absa Bank,savings
+76,8402387249,Cooperative Bank,savings
+77,6982346683,Standard Chartered,checking
+78,8987787235,Absa Bank,savings
+79,2540158627,Standard Chartered,checking
+80,2250122885,Equity Bank,savings
+81,7061816225,Cooperative Bank,checking
+82,7086196303,Standard Chartered,savings
+83,8483449897,Absa Bank,checking
+84,7384351573,Equity Bank,checking
+85,8903265555,Equity Bank,checking
+86,7100630818,Absa Bank,savings
+87,4603438452,Kenya Commercial Bank,checking
+88,1515820098,Standard Chartered,checking
+89,4253436351,Kenya Commercial Bank,checking
+90,6937539981,Standard Chartered,checking
+91,0233469298,Standard Chartered,checking
+92,7424519301,Standard Chartered,savings
+93,9424664953,Standard Chartered,checking
+94,5319445880,Kenya Commercial Bank,savings
+95,9886076878,Kenya Commercial Bank,savings
+96,6191830023,Absa Bank,savings
+97,8741034276,Cooperative Bank,savings
+98,2733602263,Standard Chartered,checking
+99,2112273437,Standard Chartered,savings
+100,2105957020,Equity Bank,savings
+101,6405236918,Absa Bank,savings
+102,3234442351,Absa Bank,savings
+103,3436575861,Kenya Commercial Bank,savings
+104,3908822016,Standard Chartered,checking
+105,8842858660,Absa Bank,savings
+106,1932634998,Kenya Commercial Bank,savings
+107,6909366507,Cooperative Bank,savings
+108,8322178401,Kenya Commercial Bank,savings
+109,1993534069,Absa Bank,checking
+110,1625300004,Equity Bank,checking
+111,8644345116,Absa Bank,savings
+112,2421236968,Standard Chartered,checking
+113,7377344390,Standard Chartered,checking
+114,7936383534,Kenya Commercial Bank,savings
+115,4318756051,Equity Bank,checking
+116,2396816230,Kenya Commercial Bank,checking
+117,4218007151,Kenya Commercial Bank,savings
+118,7391163096,Cooperative Bank,checking
+119,5086681055,Equity Bank,checking
+120,4609413436,Standard Chartered,savings
+121,6096241637,Standard Chartered,checking
+122,1745735829,Equity Bank,checking
+123,8463845774,Kenya Commercial Bank,checking
+124,1626894139,Cooperative Bank,checking
+125,0351837554,Standard Chartered,savings
+126,2820297660,Absa Bank,checking
+127,0628926855,Kenya Commercial Bank,checking
+128,1458672967,Standard Chartered,savings
+129,6190307101,Standard Chartered,savings
+130,2928666205,Kenya Commercial Bank,savings
+131,1154181308,Equity Bank,savings
+132,4635600159,Kenya Commercial Bank,checking
+133,3927985228,Absa Bank,savings
+134,0244146864,Equity Bank,checking
+135,9980667585,Equity Bank,checking
+136,5181360882,Cooperative Bank,savings
+137,1737336012,Kenya Commercial Bank,checking
+138,3259284070,Absa Bank,savings
+139,4977415101,Absa Bank,checking
+140,4201624892,Kenya Commercial Bank,checking
+141,0705703470,Cooperative Bank,checking
+142,2942424475,Equity Bank,savings
+143,3683537041,Equity Bank,checking
+144,9275516913,Kenya Commercial Bank,savings
+145,1088506003,Absa Bank,checking
+146,6688400035,Absa Bank,checking
+147,5960872076,Cooperative Bank,checking
+148,0295590788,Cooperative Bank,checking
+149,6440815700,Equity Bank,savings
+150,3088471120,Cooperative Bank,savings
+151,5141870966,Equity Bank,checking
+152,5735141692,Cooperative Bank,checking
+153,6190825616,Standard Chartered,checking
+154,2214527361,Equity Bank,savings
+155,5647129888,Kenya Commercial Bank,checking
+156,0142716136,Cooperative Bank,checking
+157,8218512302,Cooperative Bank,checking
+158,1963221042,Standard Chartered,checking
+159,5427057163,Equity Bank,savings
+160,0619246962,Standard Chartered,checking
+161,4229683683,Kenya Commercial Bank,savings
+162,8296722816,Equity Bank,savings
+163,4813107029,Equity Bank,checking
+164,6993796960,Absa Bank,checking
+165,0854796818,Kenya Commercial Bank,checking
+166,7034820519,Cooperative Bank,savings
+167,9009719196,Absa Bank,savings
+168,1158275104,Absa Bank,checking
+169,8748196222,Cooperative Bank,checking
+170,6566334004,Equity Bank,checking
+171,7547335935,Standard Chartered,checking
+172,3448876123,Absa Bank,checking
+173,6658344703,Equity Bank,checking
+174,5378202940,Equity Bank,checking
+175,6694062349,Kenya Commercial Bank,checking
+176,0105111369,Standard Chartered,savings
+177,1250376333,Cooperative Bank,savings
+178,4750489973,Equity Bank,checking
+179,2873910138,Standard Chartered,checking
+180,7806878856,Equity Bank,checking
+181,7931732895,Kenya Commercial Bank,savings
+182,2524020501,Equity Bank,checking
+183,3826372983,Equity Bank,checking
+184,2014125132,Cooperative Bank,checking
+185,5444569981,Equity Bank,savings
+186,7648802976,Kenya Commercial Bank,checking
+187,0626801061,Equity Bank,checking
+188,5760594994,Absa Bank,checking
+189,8393326029,Kenya Commercial Bank,checking
+190,6277103232,Kenya Commercial Bank,savings
+191,2682693637,Kenya Commercial Bank,checking
+192,3017047397,Cooperative Bank,checking
+193,4199429721,Standard Chartered,checking
+194,1243411027,Cooperative Bank,savings
+195,7155576068,Standard Chartered,checking
+196,3063577283,Cooperative Bank,checking
+197,7180291898,Standard Chartered,checking
+198,3287544671,Cooperative Bank,checking
+199,0962479979,Kenya Commercial Bank,savings
+200,3047842802,Absa Bank,savings
+201,2751608331,Cooperative Bank,checking
+202,7762153659,Cooperative Bank,savings
+203,8553713860,Absa Bank,checking
+204,5302922638,Cooperative Bank,savings
+205,1925411995,Cooperative Bank,checking
+206,0196458857,Absa Bank,checking
+207,5586970423,Absa Bank,savings
+208,2581787410,Kenya Commercial Bank,savings
+209,4971397088,Equity Bank,checking
+210,6833807101,Absa Bank,checking
+211,7436275802,Kenya Commercial Bank,savings
+212,7407357363,Cooperative Bank,savings
+213,2341570290,Absa Bank,checking
+214,9965166016,Equity Bank,savings
+215,7096433764,Standard Chartered,savings
+216,1935319401,Standard Chartered,checking
+217,0233661277,Equity Bank,checking
+218,3406087235,Standard Chartered,savings
+219,0773282503,Standard Chartered,savings
+220,8990154452,Kenya Commercial Bank,checking
+221,4819119715,Cooperative Bank,checking
+222,5889552718,Cooperative Bank,checking
+223,8980895460,Kenya Commercial Bank,savings
+224,5775126973,Standard Chartered,savings
+225,0170603532,Kenya Commercial Bank,checking
+226,9401999755,Kenya Commercial Bank,savings
+227,7407357363,Standard Chartered,checking
+228,4949142228,Cooperative Bank,checking
+229,4160484281,Absa Bank,checking
+230,3346025573,Absa Bank,checking
+231,2675550120,Standard Chartered,savings
+232,8124500300,Kenya Commercial Bank,checking
+233,8647005080,Equity Bank,checking
+234,4723424586,Kenya Commercial Bank,checking
+235,1593021931,Standard Chartered,checking
+236,7300961337,Standard Chartered,checking
+237,5015675727,Equity Bank,checking
+238,9349317539,Kenya Commercial Bank,savings
+239,8026955266,Kenya Commercial Bank,savings
+240,4176688717,Equity Bank,savings
+241,4330328185,Kenya Commercial Bank,checking
+242,4845978567,Equity Bank,savings
+243,5948236928,Equity Bank,checking
+244,6363323270,Absa Bank,checking
+245,8174933809,Cooperative Bank,checking
+246,2363231438,Standard Chartered,savings
+247,3769501597,Kenya Commercial Bank,savings
+248,4875334740,Cooperative Bank,savings
+249,7859552052,Cooperative Bank,savings
+250,4542678368,Standard Chartered,savings
+251,6817433834,Standard Chartered,savings
+252,5068997943,Standard Chartered,checking
+253,7693992489,Equity Bank,checking
+254,6394776409,Equity Bank,savings
+255,1790799717,Kenya Commercial Bank,checking
+256,2580523051,Standard Chartered,savings
+257,7024091143,Cooperative Bank,savings
+258,4853447541,Equity Bank,savings
+259,7048453924,Kenya Commercial Bank,savings
+260,5851562482,Equity Bank,savings
+261,2820479172,Equity Bank,checking
+262,0828456492,Equity Bank,savings
+263,0763231712,Cooperative Bank,checking
+264,7536991837,Kenya Commercial Bank,savings
+265,5039406088,Cooperative Bank,checking
+266,6463561838,Cooperative Bank,checking
+267,0345349810,Cooperative Bank,savings
+268,9287537800,Kenya Commercial Bank,savings
+269,7631603904,Absa Bank,savings
+270,3967404737,Kenya Commercial Bank,savings
+271,7517518199,Kenya Commercial Bank,checking
+272,1586188518,Absa Bank,checking
+273,9874272908,Cooperative Bank,savings
+274,8610746872,Equity Bank,checking
+275,7996263252,Standard Chartered,checking
+276,0204205685,Kenya Commercial Bank,checking
+277,3089541581,Equity Bank,savings
+278,1002252101,Cooperative Bank,savings
+279,7358695397,Absa Bank,checking
+280,5494230284,Kenya Commercial Bank,savings
+281,2733602263,Standard Chartered,savings
+282,5263876523,Standard Chartered,savings
+283,1037393645,Standard Chartered,savings
+284,7445418522,Absa Bank,checking
+285,8926097351,Absa Bank,savings
+286,5318882802,Standard Chartered,checking
+287,3924668079,Kenya Commercial Bank,checking
+288,0383859237,Kenya Commercial Bank,savings
+289,2328585957,Cooperative Bank,savings
+290,4846808988,Standard Chartered,checking
+291,8649535143,Kenya Commercial Bank,savings
+292,5399491134,Equity Bank,savings
+293,1781456536,Cooperative Bank,savings
+294,4627397817,Kenya Commercial Bank,checking
+295,8253444178,Cooperative Bank,savings
+296,3072730281,Absa Bank,checking
+297,0761471563,Cooperative Bank,savings
+298,2297571818,Standard Chartered,checking
+299,8483273945,Equity Bank,checking
+300,9839716576,Absa Bank,checking
+301,3706497291,Absa Bank,savings
+302,1943434949,Absa Bank,checking
+303,4734729456,Kenya Commercial Bank,checking
+304,5194391807,Cooperative Bank,savings
+305,3920592430,Cooperative Bank,checking
+306,9590263937,Cooperative Bank,savings
+307,1920692817,Kenya Commercial Bank,checking
+308,4920262666,Absa Bank,checking
+309,2197946382,Standard Chartered,savings
+310,4127459633,Cooperative Bank,savings
+311,3007690919,Kenya Commercial Bank,checking
+312,8207365865,Equity Bank,checking
+313,5824063334,Standard Chartered,checking
+314,3828230941,Cooperative Bank,checking
+315,0094112736,Kenya Commercial Bank,checking
+316,6972816284,Standard Chartered,savings
+317,0261705275,Cooperative Bank,savings
+318,7369688885,Absa Bank,savings
+319,2341570290,Standard Chartered,savings
+320,5583690102,Kenya Commercial Bank,checking
+321,5768397367,Absa Bank,savings
+322,9790754890,Cooperative Bank,checking
+323,8711773517,Kenya Commercial Bank,checking
+324,2558563010,Standard Chartered,savings
+325,1458672967,Kenya Commercial Bank,checking
+326,3937873485,Kenya Commercial Bank,savings
+327,9683957212,Kenya Commercial Bank,checking
+328,7981878099,Standard Chartered,checking
+329,0102838743,Absa Bank,savings
+330,0355395369,Equity Bank,checking
+331,3555063616,Standard Chartered,checking
+332,9412501391,Equity Bank,checking
+333,6457919981,Standard Chartered,savings
+334,4094539137,Cooperative Bank,checking
+335,7629822071,Equity Bank,savings
+336,4644504692,Absa Bank,savings
+337,7060022781,Kenya Commercial Bank,savings
+338,4777619913,Standard Chartered,savings
+339,1237474243,Equity Bank,savings
+340,5810954071,Equity Bank,checking
+341,5552807649,Standard Chartered,savings
+342,5544859861,Cooperative Bank,savings
+343,6193487749,Absa Bank,checking
+344,5757547702,Standard Chartered,checking
+345,2695707342,Cooperative Bank,savings
+346,2244419583,Standard Chartered,checking
+347,5756870560,Kenya Commercial Bank,savings
+348,1865333332,Standard Chartered,savings
+349,3066860763,Absa Bank,savings
+350,6466875336,Standard Chartered,checking
+351,1091147068,Cooperative Bank,savings
+352,2243444278,Absa Bank,checking
+353,4060755244,Equity Bank,savings
+354,4995423896,Absa Bank,checking
+355,7874717346,Equity Bank,savings
+356,3198578347,Absa Bank,checking
+357,7450045258,Absa Bank,checking
+358,4691326724,Equity Bank,savings
+359,3893625750,Standard Chartered,checking
+360,9206219706,Absa Bank,checking
+361,5898803912,Cooperative Bank,savings
+362,6466249461,Standard Chartered,checking
+363,5440355749,Standard Chartered,checking
+364,6025990652,Kenya Commercial Bank,savings
+365,3542004550,Absa Bank,checking
+366,1602760577,Absa Bank,checking
+367,9361631556,Absa Bank,savings
+368,8322178401,Equity Bank,savings
+369,8197318543,Equity Bank,checking
+370,5441537223,Kenya Commercial Bank,checking
+371,8279153650,Standard Chartered,checking
+372,7897731051,Standard Chartered,checking
+373,4924548793,Absa Bank,checking
+374,3928474295,Equity Bank,savings
+375,9485600225,Absa Bank,savings
+376,3316090470,Absa Bank,checking
+377,0354940573,Kenya Commercial Bank,savings
+378,2924245342,Standard Chartered,checking
+379,8427622979,Kenya Commercial Bank,checking
+380,5144426022,Absa Bank,checking
+381,9086978435,Standard Chartered,savings
+382,1560053312,Cooperative Bank,checking
+383,3552921681,Equity Bank,savings
+384,2809423783,Absa Bank,checking
+385,8603857140,Absa Bank,checking
+386,3465779492,Standard Chartered,checking
+387,5878845695,Cooperative Bank,checking
+388,7762964139,Kenya Commercial Bank,savings
+389,8610746872,Standard Chartered,savings
+390,6134122330,Cooperative Bank,checking
+391,0425777183,Kenya Commercial Bank,checking
+392,9634776837,Cooperative Bank,checking
+393,5890460010,Standard Chartered,checking
+394,0113240949,Cooperative Bank,savings
+395,8512953212,Absa Bank,savings
+396,8550565949,Standard Chartered,savings
+397,1546034933,Equity Bank,checking
+398,8376846300,Cooperative Bank,savings
+399,5334242341,Standard Chartered,savings
+400,9023779324,Kenya Commercial Bank,savings
+401,6133342274,Cooperative Bank,savings
+402,8350651448,Standard Chartered,savings
+403,3632436889,Equity Bank,checking
+404,2211379007,Equity Bank,checking
+405,7261267674,Equity Bank,savings
+406,7229707878,Standard Chartered,checking
+407,1336370592,Absa Bank,savings
+408,5134552085,Absa Bank,savings
+409,5312249321,Cooperative Bank,savings
+410,1453717834,Standard Chartered,checking
+411,3566644227,Absa Bank,savings
+412,0239087483,Cooperative Bank,checking
+413,3423671945,Cooperative Bank,checking
+414,6588985258,Equity Bank,savings
+415,8845973144,Absa Bank,checking
+416,1488016111,Cooperative Bank,checking
+417,5197822163,Kenya Commercial Bank,checking
+418,1931404565,Cooperative Bank,savings
+419,4411361649,Equity Bank,savings
+420,1214494283,Standard Chartered,savings
+421,8754775152,Standard Chartered,savings
+422,2464987457,Standard Chartered,savings
+423,3444570017,Equity Bank,savings
+424,5339551139,Kenya Commercial Bank,savings
+425,4502101558,Standard Chartered,checking
+426,0376249328,Cooperative Bank,savings
+427,3458230394,Equity Bank,savings
+428,9561936568,Absa Bank,savings
+429,7391020888,Absa Bank,savings
+430,7805661954,Cooperative Bank,savings
+431,2575891094,Equity Bank,savings
+432,9021066900,Absa Bank,savings
+433,0016228845,Standard Chartered,savings
+434,1213158156,Equity Bank,checking
+435,1582682732,Kenya Commercial Bank,checking
+436,3250885724,Absa Bank,checking
+437,8283630832,Absa Bank,checking
+438,8440571708,Equity Bank,checking
+439,7012834400,Cooperative Bank,checking
+440,8699309119,Kenya Commercial Bank,savings
+441,3273923299,Equity Bank,savings
+442,1865333332,Kenya Commercial Bank,checking
+443,7247076635,Standard Chartered,savings
+444,4949142228,Cooperative Bank,checking
+445,7238933443,Cooperative Bank,savings
+446,9119574033,Absa Bank,savings
+447,5934403044,Equity Bank,savings
+448,4698477193,Absa Bank,savings
+449,7809390271,Cooperative Bank,checking
+450,8940620788,Cooperative Bank,savings
+451,9643930370,Cooperative Bank,savings
+452,6794943281,Equity Bank,checking
+453,2096640235,Cooperative Bank,checking
+454,0568992130,Absa Bank,savings
+455,0422636901,Absa Bank,checking
+456,6919519049,Cooperative Bank,savings
+457,7454289807,Standard Chartered,savings
+458,9430722190,Absa Bank,checking
+459,3476208496,Equity Bank,checking
+460,7767045665,Standard Chartered,checking
+461,3185926382,Cooperative Bank,checking
+462,4273666274,Kenya Commercial Bank,checking
+463,3832684809,Standard Chartered,savings
+464,0756562061,Kenya Commercial Bank,checking
+465,6354555413,Kenya Commercial Bank,checking
+466,7661090580,Absa Bank,savings
+467,5865576370,Kenya Commercial Bank,savings
+468,8456818120,Cooperative Bank,checking
+469,1068537446,Kenya Commercial Bank,checking
+470,2164134681,Kenya Commercial Bank,checking
+471,0205823507,Cooperative Bank,savings
+472,9691972869,Standard Chartered,checking
+473,8646963612,Standard Chartered,checking
+474,2709705031,Kenya Commercial Bank,savings
+475,0033708459,Cooperative Bank,savings
+476,1718957537,Absa Bank,savings
+477,7735820538,Standard Chartered,savings
+478,1294951656,Standard Chartered,savings
+479,3604525572,Kenya Commercial Bank,savings
+480,2688507465,Absa Bank,savings
+481,3344909939,Standard Chartered,savings
+482,9511568575,Cooperative Bank,savings
+483,1924979572,Kenya Commercial Bank,checking
+484,2389207348,Kenya Commercial Bank,checking
+485,9059769953,Equity Bank,savings
+486,4782046909,Absa Bank,savings
+487,0510093148,Absa Bank,savings
+488,4614241890,Absa Bank,checking
+489,5638394618,Equity Bank,savings
+490,4890267090,Standard Chartered,checking
+491,8923379777,Absa Bank,checking
+492,1929699996,Absa Bank,checking
+493,2511343760,Kenya Commercial Bank,savings
+494,2630753458,Cooperative Bank,checking
+495,5000207236,Absa Bank,savings
+496,9833095683,Equity Bank,checking
+497,0956670518,Absa Bank,checking
+498,6063302308,Kenya Commercial Bank,checking
+499,6648896888,Kenya Commercial Bank,savings
+500,8712540390,Standard Chartered,checking
+501,2527667239,Standard Chartered,savings
+502,8007241962,Absa Bank,savings
+503,4790892599,Kenya Commercial Bank,savings
+504,3375829562,Standard Chartered,checking
+505,6423684259,Absa Bank,savings
+506,2110511544,Absa Bank,checking
+507,9760113323,Standard Chartered,savings
+508,4588537450,Cooperative Bank,checking
+509,2856946874,Absa Bank,savings
+510,3489099763,Cooperative Bank,checking
+511,0866543392,Cooperative Bank,checking
+512,5377638742,Cooperative Bank,checking
+513,0939897619,Absa Bank,savings
+514,7745684959,Equity Bank,checking
+515,0446067482,Equity Bank,checking
+516,3048842476,Cooperative Bank,savings
+517,1950116508,Absa Bank,savings
+518,1030440610,Kenya Commercial Bank,savings
+519,1778519428,Absa Bank,savings
+520,2250353616,Equity Bank,checking
+521,2295599295,Kenya Commercial Bank,savings
+522,0128703996,Standard Chartered,checking
+523,5985248682,Equity Bank,checking
+524,4435702878,Absa Bank,savings
+525,0420108314,Standard Chartered,savings
+526,8667243547,Standard Chartered,savings
+527,8588015414,Cooperative Bank,checking
+528,3600387589,Absa Bank,checking
+529,7132600008,Absa Bank,savings
+530,1727209449,Cooperative Bank,checking
+531,3053960133,Absa Bank,checking
+532,9020060645,Kenya Commercial Bank,checking
+533,9890977992,Equity Bank,savings
+534,4608808211,Standard Chartered,savings
+535,1780005385,Absa Bank,savings
+536,6892378808,Kenya Commercial Bank,savings
+537,3032019699,Absa Bank,savings
+538,1477729796,Absa Bank,savings
+539,2583338138,Kenya Commercial Bank,checking
+540,2757773215,Absa Bank,checking
+541,1580090047,Cooperative Bank,checking
+542,0145830229,Cooperative Bank,savings
+543,9774650303,Kenya Commercial Bank,savings
+544,5471589422,Absa Bank,savings
+545,8943540402,Absa Bank,checking
+546,1956441028,Kenya Commercial Bank,checking
+547,7408471780,Absa Bank,checking
+548,1234169404,Equity Bank,savings
+549,1852512951,Cooperative Bank,savings
+550,1342489268,Standard Chartered,savings
+551,7352248375,Standard Chartered,savings
+552,6177020050,Cooperative Bank,checking
+553,0046773209,Cooperative Bank,checking
+554,6338744948,Cooperative Bank,checking
+555,7391393498,Standard Chartered,savings
+556,8389932659,Equity Bank,checking
+557,8528879643,Cooperative Bank,checking
+558,9278597207,Cooperative Bank,checking
+559,7859552052,Standard Chartered,checking
+560,3582372460,Cooperative Bank,savings
+561,4165142116,Kenya Commercial Bank,checking
+562,7816934225,Kenya Commercial Bank,checking
+563,3355743206,Standard Chartered,checking
+564,8813208547,Cooperative Bank,savings
+565,1966860078,Kenya Commercial Bank,savings
+566,7846029046,Equity Bank,savings
+567,1467359224,Standard Chartered,savings
+568,9612093184,Equity Bank,checking
+569,8228613902,Absa Bank,checking
+570,8424616996,Standard Chartered,checking
+571,4737599326,Kenya Commercial Bank,checking
+572,5872601282,Equity Bank,savings
+573,5010764203,Standard Chartered,checking
+574,4304101376,Absa Bank,savings
+575,0291055928,Kenya Commercial Bank,checking
+576,6952464063,Kenya Commercial Bank,savings
+577,6869845916,Kenya Commercial Bank,checking
+578,5038376581,Standard Chartered,savings
+579,8352394765,Equity Bank,checking
+580,6794200250,Standard Chartered,checking
+581,2995089851,Absa Bank,checking
+582,9471000964,Absa Bank,checking
+583,3684620458,Equity Bank,checking
+584,9639214854,Cooperative Bank,savings
+585,9490647219,Absa Bank,checking
+586,1469211912,Kenya Commercial Bank,checking
+587,6415894292,Kenya Commercial Bank,savings
+588,4431646831,Cooperative Bank,checking
+589,3741169194,Standard Chartered,checking
+590,6092217956,Standard Chartered,savings
+591,6886631626,Absa Bank,savings
+592,8903325534,Kenya Commercial Bank,checking
+593,5446030084,Cooperative Bank,checking
+594,0706090013,Standard Chartered,checking
+595,9920452468,Cooperative Bank,savings
+596,0617365949,Equity Bank,savings
+597,9143895170,Standard Chartered,checking
+598,0142901002,Equity Bank,checking
+599,9235363969,Kenya Commercial Bank,checking
+600,2862041353,Standard Chartered,checking
+601,5943912033,Standard Chartered,savings
+602,0839706696,Absa Bank,checking
+603,2727953659,Absa Bank,checking
+604,0989167794,Standard Chartered,savings
+605,2504860055,Cooperative Bank,savings
+606,1506111336,Kenya Commercial Bank,savings
+607,5064507872,Cooperative Bank,checking
+608,1172927407,Absa Bank,savings
+609,7562347623,Kenya Commercial Bank,checking
+610,6811671319,Standard Chartered,savings
+611,2455764430,Kenya Commercial Bank,checking
+612,7693241267,Equity Bank,savings
+613,4076070597,Equity Bank,checking
+614,5437666815,Kenya Commercial Bank,checking
+615,2885253981,Equity Bank,checking
+616,7049165194,Standard Chartered,checking
+617,3329065706,Cooperative Bank,checking
+618,3087836188,Kenya Commercial Bank,savings
+619,4673859847,Cooperative Bank,savings
+620,9280640732,Absa Bank,checking
+621,2745818928,Absa Bank,savings
+622,9641081275,Equity Bank,savings
+623,4108262717,Absa Bank,checking
+624,6976122299,Equity Bank,checking
+625,6849643606,Standard Chartered,savings
+626,6101641031,Cooperative Bank,checking
+627,9044430037,Equity Bank,checking
+628,7016333388,Absa Bank,checking
+629,8754900056,Equity Bank,savings
+630,6287134040,Absa Bank,checking
+631,8487378159,Standard Chartered,savings
+632,8129833018,Absa Bank,checking
+633,6284301486,Absa Bank,checking
+634,6152456652,Absa Bank,savings
+635,1850645745,Standard Chartered,savings
+636,2345369425,Equity Bank,savings
+637,9548285319,Equity Bank,checking
+638,1603479259,Equity Bank,checking
+639,4968812070,Cooperative Bank,savings
+640,7635645716,Standard Chartered,savings
+641,5028809537,Cooperative Bank,checking
+642,3800769450,Kenya Commercial Bank,savings
+643,8505990490,Cooperative Bank,checking
+644,4683176829,Absa Bank,checking
+645,9359526264,Standard Chartered,checking
+646,1900007803,Standard Chartered,checking
+647,1339461293,Standard Chartered,savings
+648,3500882261,Equity Bank,checking
+649,4703364167,Cooperative Bank,checking
+650,2512613846,Kenya Commercial Bank,checking
+651,1673391940,Equity Bank,checking
+652,4881922217,Standard Chartered,checking
+653,4549101204,Cooperative Bank,checking
+654,7087180855,Equity Bank,checking
+655,5758704763,Standard Chartered,checking
+656,3535811270,Absa Bank,checking
+657,0011979230,Cooperative Bank,checking
+658,3365624245,Standard Chartered,checking
+659,8644345116,Cooperative Bank,savings
+660,5570117266,Cooperative Bank,checking
+661,3167383133,Equity Bank,savings
+662,0176273106,Cooperative Bank,checking
+663,6715715458,Absa Bank,savings
+664,4566209655,Equity Bank,savings
+665,1593315771,Kenya Commercial Bank,savings
+666,1033979305,Standard Chartered,checking
+667,2156686987,Standard Chartered,checking
+668,5084279242,Absa Bank,savings
+669,3552728111,Absa Bank,checking
+670,8259705658,Equity Bank,checking
+671,0549375715,Standard Chartered,savings
+672,5721098113,Standard Chartered,checking
+673,0061054737,Equity Bank,checking
+674,5585614023,Equity Bank,checking
+675,3550300984,Equity Bank,checking
+676,3615024005,Standard Chartered,savings
+677,3092607804,Equity Bank,checking
+678,6207907868,Cooperative Bank,savings
+679,2097430382,Kenya Commercial Bank,checking
+680,8307326032,Standard Chartered,savings
+681,0362564252,Absa Bank,savings
+682,5942658007,Cooperative Bank,savings
+683,6407421308,Kenya Commercial Bank,savings
+684,7938567282,Equity Bank,savings
+685,1651109159,Kenya Commercial Bank,checking
+686,8143439793,Absa Bank,checking
+687,8203116599,Standard Chartered,checking
+688,5768671108,Standard Chartered,checking
+689,0273232277,Absa Bank,savings
+690,5422833050,Equity Bank,savings
+691,7349491412,Absa Bank,savings
+692,7051361764,Equity Bank,savings
+693,4104133926,Equity Bank,checking
+694,4110520360,Equity Bank,checking
+695,3555462876,Kenya Commercial Bank,savings
+696,9858463910,Absa Bank,checking
+697,7893483302,Cooperative Bank,savings
+698,0883785538,Standard Chartered,savings
+699,1133825833,Kenya Commercial Bank,savings
+700,9854817187,Standard Chartered,savings
+701,1887883042,Kenya Commercial Bank,savings
+702,2921447568,Standard Chartered,savings
+703,3885034973,Cooperative Bank,savings
+704,5913574531,Cooperative Bank,checking
+705,4396514141,Cooperative Bank,savings
+706,0660604769,Cooperative Bank,savings
+707,3045815536,Kenya Commercial Bank,checking
+708,3701712842,Cooperative Bank,savings
+709,5095221841,Absa Bank,savings
+710,0723802447,Equity Bank,checking
+711,2997439900,Absa Bank,checking
+712,4260568250,Cooperative Bank,checking
+713,7849050698,Standard Chartered,savings
+714,6298151026,Kenya Commercial Bank,checking
+715,8805651975,Equity Bank,savings
+716,0276725644,Cooperative Bank,savings
+717,1648227681,Absa Bank,savings
+718,3861650124,Absa Bank,savings
+719,2394541450,Equity Bank,checking
+720,6503054515,Equity Bank,checking
+721,2636270519,Equity Bank,checking
+722,5252384519,Equity Bank,savings
+723,6848048871,Kenya Commercial Bank,checking
+724,0624929859,Cooperative Bank,checking
+725,9819242454,Equity Bank,checking
+726,9409814904,Equity Bank,checking
+727,7455472652,Equity Bank,checking
+728,7648379533,Absa Bank,checking
+729,8316954568,Equity Bank,checking
+730,5517832231,Absa Bank,checking
+731,1981395997,Kenya Commercial Bank,savings
+732,4750858934,Kenya Commercial Bank,savings
+733,8507380486,Standard Chartered,checking
+734,0475620131,Absa Bank,checking
+735,1909333336,Standard Chartered,savings
+736,6667738332,Cooperative Bank,savings
+737,4779849603,Kenya Commercial Bank,checking
+738,0626345522,Absa Bank,checking
+739,3727317101,Standard Chartered,savings
+740,3795307876,Standard Chartered,checking
+741,5016199521,Absa Bank,savings
+742,8868176866,Cooperative Bank,savings
+743,0172838659,Absa Bank,savings
+744,3874906938,Equity Bank,checking
+745,6390034996,Standard Chartered,savings
+746,7183204375,Kenya Commercial Bank,savings
+747,6369566929,Standard Chartered,savings
+748,5421632545,Standard Chartered,checking
+749,0752992525,Standard Chartered,checking
+750,6722443274,Absa Bank,savings
+751,3465203066,Cooperative Bank,checking
+752,2599035566,Kenya Commercial Bank,checking
+753,4073156286,Cooperative Bank,checking
+754,4699636327,Absa Bank,checking
+755,4477844225,Equity Bank,savings
+756,9171664023,Cooperative Bank,checking
+757,7229889621,Absa Bank,checking
+758,9687868910,Kenya Commercial Bank,savings
+759,3832356500,Equity Bank,savings
+760,7380299636,Equity Bank,checking
+761,4861499588,Equity Bank,savings
+762,4831027490,Equity Bank,checking
+763,4025068421,Absa Bank,checking
+764,2647827160,Standard Chartered,checking
+765,4643089767,Standard Chartered,savings
+766,6893821694,Standard Chartered,checking
+767,6490779277,Kenya Commercial Bank,savings
+768,2066570659,Cooperative Bank,savings
+769,6327006661,Standard Chartered,checking
+770,4612015327,Cooperative Bank,checking
+771,7562051971,Cooperative Bank,savings
+772,5283100767,Equity Bank,savings
+773,1303377973,Equity Bank,checking
+774,3774688567,Equity Bank,savings
+775,6055755189,Kenya Commercial Bank,checking
+776,7824160643,Standard Chartered,checking
+777,7604281376,Kenya Commercial Bank,savings
+778,4985343750,Equity Bank,savings
+779,8612750425,Absa Bank,checking
+780,2911162826,Equity Bank,savings
+781,0566117741,Kenya Commercial Bank,checking
+782,6980694449,Absa Bank,savings
+783,4417029971,Kenya Commercial Bank,savings
+784,0820150840,Absa Bank,checking
+785,2950256042,Cooperative Bank,checking
+786,2213704644,Standard Chartered,savings
+787,1101652695,Kenya Commercial Bank,savings
+788,4772667537,Absa Bank,savings
+789,8268357246,Kenya Commercial Bank,savings
+790,7756795583,Equity Bank,savings
+791,2818065040,Kenya Commercial Bank,savings
+792,7323874279,Equity Bank,savings
+793,1819218508,Equity Bank,checking
+794,6859772986,Kenya Commercial Bank,checking
+795,0130380967,Absa Bank,savings
+796,1141589889,Absa Bank,savings
+797,1394840403,Absa Bank,checking
+798,9814288451,Absa Bank,checking
+799,3343556782,Standard Chartered,checking
+800,6321624806,Kenya Commercial Bank,checking
+801,9678390636,Equity Bank,savings
+802,6443500669,Cooperative Bank,savings
+803,7701765990,Equity Bank,savings
+804,6408909530,Standard Chartered,savings
+805,2822409546,Equity Bank,checking
+806,2704305726,Cooperative Bank,checking
+807,6232346918,Kenya Commercial Bank,checking
+808,5553511421,Equity Bank,checking
+809,1789342214,Cooperative Bank,checking
+810,4317384791,Standard Chartered,savings
+811,3426153606,Cooperative Bank,savings
+812,3823504342,Equity Bank,savings
+813,4052321979,Cooperative Bank,savings
+814,9753013214,Cooperative Bank,checking
+815,8065162785,Kenya Commercial Bank,savings
+816,5693258004,Kenya Commercial Bank,savings
+817,9693538680,Absa Bank,checking
+818,5905608857,Equity Bank,savings
+819,2063521542,Equity Bank,checking
+820,5959283149,Standard Chartered,savings
+821,5615506031,Standard Chartered,savings
+822,3541781990,Kenya Commercial Bank,savings
+823,5847927493,Kenya Commercial Bank,checking
+824,3905548617,Standard Chartered,savings
+825,6381525831,Absa Bank,savings
+826,7656236017,Equity Bank,savings
+827,8549862668,Kenya Commercial Bank,checking
+828,5395306507,Standard Chartered,savings
+829,8892456104,Standard Chartered,savings
+830,8900994127,Cooperative Bank,checking
+831,2851195378,Absa Bank,savings
+832,8563809227,Cooperative Bank,checking
+833,1913863657,Standard Chartered,checking
+834,5016512821,Standard Chartered,checking
+835,6093508416,Absa Bank,savings
+836,3968854428,Kenya Commercial Bank,savings
+837,1506860642,Absa Bank,checking
+838,6588161075,Cooperative Bank,checking
+839,9897798393,Cooperative Bank,checking
+840,5598374395,Standard Chartered,savings
+841,3942013428,Equity Bank,checking
+842,5126520863,Kenya Commercial Bank,checking
+843,3744968556,Equity Bank,checking
+844,3632151186,Cooperative Bank,savings
+845,6887001647,Cooperative Bank,savings
+846,8598564924,Cooperative Bank,checking
+847,6934655743,Kenya Commercial Bank,checking
+848,3936517437,Absa Bank,savings
+849,0361436409,Standard Chartered,checking
+850,6594538015,Equity Bank,savings
+851,2815639177,Cooperative Bank,checking
+852,1135913801,Absa Bank,savings
+853,4739218240,Equity Bank,savings
+854,6917037838,Cooperative Bank,savings
+855,6069792730,Absa Bank,savings
+856,5901137069,Equity Bank,checking
+857,0113507733,Absa Bank,savings
+858,7893611037,Cooperative Bank,savings
+859,4012026913,Equity Bank,savings
+860,5035992394,Standard Chartered,checking
+861,0758672750,Cooperative Bank,checking
+862,9889067160,Cooperative Bank,savings
+863,4904336375,Standard Chartered,savings
+864,3984771220,Equity Bank,savings
+865,2010458183,Equity Bank,checking
+866,7703789131,Equity Bank,savings
+867,4891076921,Standard Chartered,savings
+868,2167001491,Equity Bank,checking
+869,3685722133,Absa Bank,checking
+870,2754430778,Standard Chartered,checking
+871,9202504538,Equity Bank,checking
+872,4119481079,Equity Bank,checking
+873,1355444576,Equity Bank,savings
+874,4519981705,Cooperative Bank,savings
+875,2601678298,Kenya Commercial Bank,checking
+876,1315183658,Standard Chartered,savings
+877,2860419619,Cooperative Bank,savings
+878,1387927465,Standard Chartered,savings
+879,8637573450,Equity Bank,checking
+880,4276045804,Cooperative Bank,checking
+881,4463705793,Cooperative Bank,savings
+882,7561886731,Cooperative Bank,checking
+883,1168834691,Absa Bank,checking
+884,6065203442,Absa Bank,checking
+885,2779142729,Kenya Commercial Bank,checking
+886,2068784387,Equity Bank,savings
+887,0695609729,Kenya Commercial Bank,savings
+888,3772444466,Cooperative Bank,checking
+889,4924605777,Kenya Commercial Bank,savings
+890,8273621153,Standard Chartered,savings
+891,2009746678,Standard Chartered,savings
+892,2609280046,Cooperative Bank,savings
+893,8300755047,Absa Bank,checking
+894,2229303214,Kenya Commercial Bank,savings
+895,7519107178,Cooperative Bank,savings
+896,6201890264,Cooperative Bank,checking
+897,8028101759,Cooperative Bank,savings
+898,0570661722,Kenya Commercial Bank,savings
+899,9565785078,Kenya Commercial Bank,savings
+900,6517691717,Equity Bank,checking
+901,3078213623,Kenya Commercial Bank,savings
+902,2129453420,Kenya Commercial Bank,savings
+903,9161812044,Standard Chartered,savings
+904,4500619576,Kenya Commercial Bank,savings
+905,7941567383,Equity Bank,savings
+906,8959763848,Standard Chartered,checking
+907,4109502056,Absa Bank,checking
+908,2474828590,Absa Bank,checking
+909,4073500806,Standard Chartered,savings
+910,6107783934,Cooperative Bank,checking
+911,5778243365,Standard Chartered,savings
+912,0161838242,Kenya Commercial Bank,savings
+913,9428697430,Kenya Commercial Bank,checking
+914,4618346611,Cooperative Bank,savings
+915,2501524543,Absa Bank,checking
+916,8730326925,Equity Bank,checking
+917,2396816230,Equity Bank,savings
+918,0804000680,Equity Bank,savings
+919,0706044583,Absa Bank,checking
+920,0822527268,Absa Bank,savings
+921,6114844026,Kenya Commercial Bank,savings
+922,0853733105,Cooperative Bank,checking
+923,8986886421,Standard Chartered,savings
+924,1554732786,Absa Bank,savings
+925,6090337433,Equity Bank,savings
+926,2270191493,Equity Bank,checking
+927,9009918478,Standard Chartered,checking
+928,0943846713,Absa Bank,checking
+929,7282606760,Equity Bank,checking
+930,8129960126,Absa Bank,savings
+931,7791588390,Kenya Commercial Bank,checking
+932,7102544035,Equity Bank,savings
+933,2315662202,Absa Bank,savings
+934,4938083518,Standard Chartered,checking
+935,0705483039,Cooperative Bank,checking
+936,8687634232,Cooperative Bank,checking
+937,9704264765,Equity Bank,checking
+938,4505667403,Cooperative Bank,checking
+939,4203070714,Standard Chartered,savings
+940,6964156944,Cooperative Bank,checking
+941,8007241962,Cooperative Bank,checking
+942,2112875743,Absa Bank,checking
+943,2643473807,Standard Chartered,savings
+944,3326616820,Cooperative Bank,checking
+945,3572678097,Absa Bank,checking
+946,8142259184,Cooperative Bank,savings
+947,9721564753,Equity Bank,checking
+948,6928734578,Standard Chartered,savings
+949,4182643813,Standard Chartered,checking
+950,7534840434,Kenya Commercial Bank,savings
+951,7126995834,Kenya Commercial Bank,checking
+952,7665764839,Kenya Commercial Bank,savings
+953,4961468549,Absa Bank,savings
+954,4655414319,Equity Bank,savings
+955,0620723128,Kenya Commercial Bank,savings
+956,3989583479,Absa Bank,savings
+957,4461827383,Standard Chartered,savings
+958,8130232979,Kenya Commercial Bank,savings
+959,3243805635,Absa Bank,checking
+960,0804615102,Equity Bank,checking
+961,3913456925,Equity Bank,checking
+962,8933580497,Absa Bank,checking
+963,5637019268,Kenya Commercial Bank,savings
+964,1496734651,Standard Chartered,savings
+965,1110576179,Kenya Commercial Bank,savings
+966,0679694449,Kenya Commercial Bank,checking
+967,9078096685,Kenya Commercial Bank,savings
+968,8294941181,Cooperative Bank,checking
+969,6761065958,Standard Chartered,savings
+970,0306361989,Cooperative Bank,savings
+971,0508080739,Equity Bank,checking
+972,1909333336,Cooperative Bank,savings
+973,3812620849,Cooperative Bank,savings
+974,8973179796,Standard Chartered,savings
+975,3504573904,Equity Bank,savings
+976,0378767095,Cooperative Bank,savings
+977,6265684408,Cooperative Bank,savings
+978,5868380612,Standard Chartered,savings
+979,7659395647,Standard Chartered,savings
+980,0420097463,Cooperative Bank,savings
+981,4590197369,Kenya Commercial Bank,checking
+982,0177080953,Kenya Commercial Bank,savings
+983,6518561325,Equity Bank,checking
+984,4211977950,Kenya Commercial Bank,savings
+985,1124418391,Kenya Commercial Bank,checking
+986,9168137955,Kenya Commercial Bank,savings
+987,1290453963,Absa Bank,savings
+988,5691502281,Standard Chartered,savings
+989,2609597707,Cooperative Bank,savings
+990,9725053341,Kenya Commercial Bank,checking
+991,2998309348,Standard Chartered,savings
+992,3557714231,Absa Bank,savings
+993,3259650186,Absa Bank,savings
+994,7622068519,Kenya Commercial Bank,checking
+995,7372282001,Equity Bank,savings
+996,3302658083,Standard Chartered,savings
+997,8906475394,Standard Chartered,checking
+998,3647020442,Standard Chartered,checking
+999,7715594962,Cooperative Bank,savings
+1000,7610188897,Equity Bank,savings
+1001,3526925821,Kenya Commercial Bank,checking
+1002,7663385016,Standard Chartered,checking
+1003,7149159433,Standard Chartered,checking
+1004,0773282503,Cooperative Bank,savings
+1005,8737597784,Cooperative Bank,checking
+1006,4850640884,Cooperative Bank,checking
+1007,0787613262,Absa Bank,checking
+1008,2539415457,Absa Bank,savings
+1009,4249731862,Kenya Commercial Bank,savings
+1010,4812368365,Kenya Commercial Bank,checking
+1011,7440363290,Equity Bank,savings
+1012,2113165536,Cooperative Bank,savings
+1013,3663842541,Absa Bank,checking
+1014,7723511100,Absa Bank,checking
+1015,4431086754,Standard Chartered,checking
+1016,2105997379,Equity Bank,savings
+1017,7433591799,Standard Chartered,checking
+1018,3229090081,Standard Chartered,checking
+1019,7294218194,Kenya Commercial Bank,checking
+1020,7843429628,Equity Bank,savings
+1021,0206941529,Standard Chartered,checking
+1022,5742530796,Absa Bank,checking
+1023,9751026191,Equity Bank,savings
+1024,9143278321,Cooperative Bank,checking
+1025,4219117361,Standard Chartered,savings
+1026,5418237670,Absa Bank,checking
+1027,1647632507,Equity Bank,checking
+1028,0649003782,Absa Bank,savings
+1029,2679805830,Standard Chartered,savings
+1030,3328640185,Kenya Commercial Bank,savings
+1031,7619059718,Equity Bank,checking
+1032,2538934341,Cooperative Bank,checking
+1033,8582445260,Equity Bank,savings
+1034,2818584460,Kenya Commercial Bank,checking
+1035,4201190248,Cooperative Bank,checking
+1036,6522826244,Equity Bank,checking
+1037,2114752524,Absa Bank,savings
+1038,7797851361,Standard Chartered,savings
+1039,6356696078,Kenya Commercial Bank,savings
+1040,6274973146,Equity Bank,checking
+1041,7674118923,Kenya Commercial Bank,checking
+1042,5719430637,Kenya Commercial Bank,checking
+1043,3088471120,Equity Bank,checking
+1044,7825479983,Equity Bank,checking
+1045,3906528641,Standard Chartered,savings
+1046,0239879468,Cooperative Bank,savings
+1047,4748367093,Absa Bank,checking
+1048,7139557682,Kenya Commercial Bank,checking
+1049,6921441477,Cooperative Bank,savings
+1050,0139175490,Standard Chartered,savings

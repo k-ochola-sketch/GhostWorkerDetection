@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ghost Worker Detection Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>   
+        .high-risk { background-color: #f8d7da; }
+        .medium-risk { background-color: #cdd9ffc9; }
+        .low-risk { background-color: #d1ecf1; }
+        .suspect-card { margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-dark bg-dark">
+        <div class="container">
+            <span class="navbar-brand mb-0 h1">Ghost Worker Detection System</span>
+            <span class="navbar-text">Ministry of Public Service - Kenya</span>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        <div class="row">
+            <div class="col-md-8">
+                <h2>Dashboard Overview</h2>
+                <div class="row">
+                    <div class="col-md-3">
+                        <div class="card text-center">
+                            <div class="card-body">
+                                <h5 class="card-title" id="total-suspects">0</h5>
+                                <p class="card-text">Total Suspects</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="card text-center">
+                            <div class="card-body">
+                                <h5 class="card-title text-danger" id="high-risk">0</h5>
+                                <p class="card-text">High Risk</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="card text-center">
+                            <div class="card-body">
+                                <h5 class="card-title text-warning" id="medium-risk">0</h5>
+                                <p class="card-text">Medium Risk</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="card text-center">
+                            <div class="card-body">
+                                <h5 class="card-title text-info" id="low-risk">0</h5>
+                                <p class="card-text">Low Risk</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-4">
+                    <h4>Suspected Ghost Workers by Department</h4>
+                    <canvas id="departmentChart"></canvas>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <h3>Search & Filter</h3>
+                <div class="mb-3">
+                    <input type="text" class="form-control" id="search-input" placeholder="Search by name or ID">
+                </div>
+                <div class="mb-3">
+                    <select class="form-select" id="department-filter">
+                        <option value="">All Departments</option>
+                    </select>
+                </div>
+                <div class="mb-3">
+                    <select class="form-select" id="status-filter">
+                        <option value="">All Status</option>
+                        <option value="active">Active</option>
+                        <option value="inactive">Inactive</option>
+                        <option value="deceased">Deceased</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mt-4">
+            <div class="col-12">
+                <h3>Suspected Ghost Workers</h3>
+                <div id="suspects-list" class="row">
+                    <!-- Suspects will be loaded here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal for employee details -->
+    <div class="modal fade" id="employeeModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Employee Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body" id="employee-details">
+                    <!-- Employee details will be loaded here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="dashboard.js"></script>
+</body>
+</html>
